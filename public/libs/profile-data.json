@@ -8,10 +8,10 @@
   "publicRepos": 34,
   "totalStars": 267,
   "organizationCount": 11,
-  "commitCount": 1570,
-  "publicCommitCount": 342,
-  "privateCommitCount": 1228,
-  "refreshedAt": "2026-11-28T07:55:11.713Z",
+  "commitCount": 1575,
+  "publicCommitCount": 343,
+  "privateCommitCount": 1232,
+  "refreshedAt": "2026-11-28T16:55:49.550Z",
   "repositories": [
     {
       "name": "kilic.db",
@@ -75,7 +75,7 @@
       "openIssues": 0,
       "private": true,
       "updatedAt": "2026-11-17T14:02:55Z",
-      "pushedAt": "2026-11-27T22:28:03Z",
+      "pushedAt": "2026-11-28T13:48:43Z",
       "url": "https://github.com/velity-app/mobile"
     }
   ],
@@ -123,44 +123,44 @@
   ],
   "commits": [
     {
+      "sha": "45db2285152d47f7c41b364dbf5d4f50e703d4d2",
+      "shortSha": "45db228",
+      "message": "fix(backend): do not invalidate cache connectio",
+      "repository": "velity-app/backend",
+      "url": "https://github.com/velity-app/backend/commit/45db2285152d47f7c41b364dbf5d4f50e703d4d2",
+      "date": "2026-11-28T14:23:13Z"
+    },
+    {
+      "sha": "cd01a4595d6a962e5e50b4f287faca2cd1d1b3fb",
+      "shortSha": "cd01a45",
+      "message": "perf(backend): add schema 13 indexes, realtime",
+      "repository": "velity-app/backend",
+      "url": "https://github.com/velity-app/backend/commit/cd01a4595d6a962e5e50b4f287faca2cd1d1b3fb",
+      "date": "2026-11-28T13:58:26Z"
+    },
+    {
+      "sha": "35540ad9041b5c78199f7f84f4fd8b5e5533a590",
+      "shortSha": "35540ad",
+      "message": "Merge branch 'dev'",
+      "repository": "velity-app/mobile",
+      "url": "https://github.com/velity-app/mobile/commit/35540ad9041b5c78199f7f84f4fd8b5e5533a590",
+      "date": "2026-11-28T13:48:41Z"
+    },
+    {
+      "sha": "eb1bebdd600f6efadb94d70c36319c81ff4555b4",
+      "shortSha": "eb1bebd",
+      "message": "perf(mobile): eliminate realtime, render, and s",
+      "repository": "velity-app/mobile",
+      "url": "https://github.com/velity-app/mobile/commit/eb1bebdd600f6efadb94d70c36319c81ff4555b4",
+      "date": "2026-11-28T13:32:50Z"
+    },
+    {
       "sha": "33689a7d1e481f7b448780210c4e9979b4269d4a",
       "shortSha": "33689a7",
       "message": "Merge branch 'dev' into main",
       "repository": "velity-app/mobile",
       "url": "https://github.com/velity-app/mobile/commit/33689a7d1e481f7b448780210c4e9979b4269d4a",
       "date": "2026-11-27T22:28:00Z"
-    },
-    {
-      "sha": "47fe214b7e8cbeb9b777975ec265c67b6a50c488",
-      "shortSha": "47fe214",
-      "message": "test(feed): use valid operationId length in hyb",
-      "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/47fe214b7e8cbeb9b777975ec265c67b6a50c488",
-      "date": "2026-11-27T22:02:47Z"
-    },
-    {
-      "sha": "a8180da758b027c325aa86dc565b201c259a9175",
-      "shortSha": "a8180da",
-      "message": "fix(android): smooth IME keyboard layout transi",
-      "repository": "velity-app/mobile",
-      "url": "https://github.com/velity-app/mobile/commit/a8180da758b027c325aa86dc565b201c259a9175",
-      "date": "2026-11-27T21:58:31Z"
-    },
-    {
-      "sha": "c99968d68ad46d7ef6772ee58065c1a6a35214f1",
-      "shortSha": "c99968d",
-      "message": "fix(feed): chunk post projection over 100 hybri",
-      "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/c99968d68ad46d7ef6772ee58065c1a6a35214f1",
-      "date": "2026-11-27T21:53:56Z"
-    },
-    {
-      "sha": "19df0fb1393baf8b3b044ccfa66c8abec3b2c65a",
-      "shortSha": "19df0fb",
-      "message": "fix(schema): keep baseline postgres.sql immutab",
-      "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/19df0fb1393baf8b3b044ccfa66c8abec3b2c65a",
-      "date": "2026-11-27T20:53:56Z"
     }
   ]
 }
