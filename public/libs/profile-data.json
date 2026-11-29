@@ -8,10 +8,10 @@
   "publicRepos": 34,
   "totalStars": 267,
   "organizationCount": 11,
-  "commitCount": 1575,
-  "publicCommitCount": 343,
-  "privateCommitCount": 1232,
-  "refreshedAt": "2026-11-28T16:55:49.550Z",
+  "commitCount": 1580,
+  "publicCommitCount": 344,
+  "privateCommitCount": 1236,
+  "refreshedAt": "2026-11-29T01:20:32.667Z",
   "repositories": [
     {
       "name": "kilic.db",
@@ -75,7 +75,7 @@
       "openIssues": 0,
       "private": true,
       "updatedAt": "2026-11-17T14:02:55Z",
-      "pushedAt": "2026-11-28T13:48:43Z",
+      "pushedAt": "2026-11-28T22:37:46Z",
       "url": "https://github.com/velity-app/mobile"
     }
   ],
@@ -123,44 +123,44 @@
   ],
   "commits": [
     {
+      "sha": "47e1193bba18b7bb6fd8358de660c6d771a90f8b",
+      "shortSha": "47e1193",
+      "message": "fix(backend): remove release_policy seed from s",
+      "repository": "velity-app/backend",
+      "url": "https://github.com/velity-app/backend/commit/47e1193bba18b7bb6fd8358de660c6d771a90f8b",
+      "date": "2026-11-28T22:03:24Z"
+    },
+    {
+      "sha": "78f3dbda5ff0e25c16c9a52405e8b552242cffb8",
+      "shortSha": "78f3dbd",
+      "message": "feat(backend): add Sign in with Apple, Schema 1",
+      "repository": "velity-app/backend",
+      "url": "https://github.com/velity-app/backend/commit/78f3dbda5ff0e25c16c9a52405e8b552242cffb8",
+      "date": "2026-11-28T21:43:21Z"
+    },
+    {
+      "sha": "97ceda395714e088c38509972e2e269f69d47891",
+      "shortSha": "97ceda3",
+      "message": "feat(web): add iOS App Store CTA and Universal",
+      "repository": "velity-app/web",
+      "url": "https://github.com/velity-app/web/commit/97ceda395714e088c38509972e2e269f69d47891",
+      "date": "2026-11-28T21:42:45Z"
+    },
+    {
+      "sha": "3a25769e325ed2b94ca1fa35231844bad5d4ecc9",
+      "shortSha": "3a25769",
+      "message": "feat(contracts): add Apple Sign-In schema, plat",
+      "repository": "velity-app/contracts",
+      "url": "https://github.com/velity-app/contracts/commit/3a25769e325ed2b94ca1fa35231844bad5d4ecc9",
+      "date": "2026-11-28T21:42:21Z"
+    },
+    {
       "sha": "45db2285152d47f7c41b364dbf5d4f50e703d4d2",
       "shortSha": "45db228",
       "message": "fix(backend): do not invalidate cache connectio",
       "repository": "velity-app/backend",
       "url": "https://github.com/velity-app/backend/commit/45db2285152d47f7c41b364dbf5d4f50e703d4d2",
       "date": "2026-11-28T14:23:13Z"
-    },
-    {
-      "sha": "cd01a4595d6a962e5e50b4f287faca2cd1d1b3fb",
-      "shortSha": "cd01a45",
-      "message": "perf(backend): add schema 13 indexes, realtime",
-      "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/cd01a4595d6a962e5e50b4f287faca2cd1d1b3fb",
-      "date": "2026-11-28T13:58:26Z"
-    },
-    {
-      "sha": "35540ad9041b5c78199f7f84f4fd8b5e5533a590",
-      "shortSha": "35540ad",
-      "message": "Merge branch 'dev'",
-      "repository": "velity-app/mobile",
-      "url": "https://github.com/velity-app/mobile/commit/35540ad9041b5c78199f7f84f4fd8b5e5533a590",
-      "date": "2026-11-28T13:48:41Z"
-    },
-    {
-      "sha": "eb1bebdd600f6efadb94d70c36319c81ff4555b4",
-      "shortSha": "eb1bebd",
-      "message": "perf(mobile): eliminate realtime, render, and s",
-      "repository": "velity-app/mobile",
-      "url": "https://github.com/velity-app/mobile/commit/eb1bebdd600f6efadb94d70c36319c81ff4555b4",
-      "date": "2026-11-28T13:32:50Z"
-    },
-    {
-      "sha": "33689a7d1e481f7b448780210c4e9979b4269d4a",
-      "shortSha": "33689a7",
-      "message": "Merge branch 'dev' into main",
-      "repository": "velity-app/mobile",
-      "url": "https://github.com/velity-app/mobile/commit/33689a7d1e481f7b448780210c4e9979b4269d4a",
-      "date": "2026-11-27T22:28:00Z"
     }
   ]
 }
