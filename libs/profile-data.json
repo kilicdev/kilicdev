@@ -2,16 +2,16 @@
   "username": "kilicdev",
   "name": "Kılıç Sarsılmaz",
   "bio": "Software Architect & Senior Full Stack Engineer",
-  "followers": 982,
+  "followers": 981,
   "following": 180,
   "totalRepos": 75,
   "publicRepos": 34,
   "totalStars": 267,
   "organizationCount": 11,
-  "commitCount": 1582,
-  "publicCommitCount": 347,
-  "privateCommitCount": 1235,
-  "refreshedAt": "2026-11-30T08:30:52.053Z",
+  "commitCount": 1592,
+  "publicCommitCount": 348,
+  "privateCommitCount": 1244,
+  "refreshedAt": "2026-12-01T02:16:04.553Z",
   "repositories": [
     {
       "name": "kilic.db",
@@ -75,7 +75,7 @@
       "openIssues": 0,
       "private": true,
       "updatedAt": "2026-11-17T14:02:55Z",
-      "pushedAt": "2026-11-29T11:50:23Z",
+      "pushedAt": "2026-11-30T17:48:30Z",
       "url": "https://github.com/velity-app/mobile"
     }
   ],
@@ -123,44 +123,44 @@
   ],
   "commits": [
     {
-      "sha": "47e1193bba18b7bb6fd8358de660c6d771a90f8b",
-      "shortSha": "47e1193",
-      "message": "fix(backend): remove release_policy seed from s",
+      "sha": "136713d762fe7c120ed10d7efc6d4202aec9ff88",
+      "shortSha": "136713d",
+      "message": "Keep session context hints independent of group",
       "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/47e1193bba18b7bb6fd8358de660c6d771a90f8b",
-      "date": "2026-11-28T22:03:24Z"
+      "url": "https://github.com/velity-app/backend/commit/136713d762fe7c120ed10d7efc6d4202aec9ff88",
+      "date": "2026-11-30T20:55:59Z"
     },
     {
-      "sha": "78f3dbda5ff0e25c16c9a52405e8b552242cffb8",
-      "shortSha": "78f3dbd",
-      "message": "feat(backend): add Sign in with Apple, Schema 1",
+      "sha": "99426f5211820824cd7662797ea7487ee736084f",
+      "shortSha": "99426f5",
+      "message": "Reduce query compilation and chat event index c",
       "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/78f3dbda5ff0e25c16c9a52405e8b552242cffb8",
-      "date": "2026-11-28T21:43:21Z"
+      "url": "https://github.com/velity-app/backend/commit/99426f5211820824cd7662797ea7487ee736084f",
+      "date": "2026-11-30T20:36:34Z"
     },
     {
-      "sha": "97ceda395714e088c38509972e2e269f69d47891",
-      "shortSha": "97ceda3",
-      "message": "feat(web): add iOS App Store CTA and Universal",
-      "repository": "velity-app/web",
-      "url": "https://github.com/velity-app/web/commit/97ceda395714e088c38509972e2e269f69d47891",
-      "date": "2026-11-28T21:42:45Z"
-    },
-    {
-      "sha": "3a25769e325ed2b94ca1fa35231844bad5d4ecc9",
-      "shortSha": "3a25769",
-      "message": "feat(contracts): add Apple Sign-In schema, plat",
-      "repository": "velity-app/contracts",
-      "url": "https://github.com/velity-app/contracts/commit/3a25769e325ed2b94ca1fa35231844bad5d4ecc9",
-      "date": "2026-11-28T21:42:21Z"
-    },
-    {
-      "sha": "45db2285152d47f7c41b364dbf5d4f50e703d4d2",
-      "shortSha": "45db228",
-      "message": "fix(backend): do not invalidate cache connectio",
+      "sha": "2e8d802c9df8b6566d2c2c9a2d4380881d232f96",
+      "shortSha": "2e8d802",
+      "message": "Bound chat transport storage while preserving m",
       "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/45db2285152d47f7c41b364dbf5d4f50e703d4d2",
-      "date": "2026-11-28T14:23:13Z"
+      "url": "https://github.com/velity-app/backend/commit/2e8d802c9df8b6566d2c2c9a2d4380881d232f96",
+      "date": "2026-11-30T19:59:32Z"
+    },
+    {
+      "sha": "cce53c1d7baaa4e2afaf3eeef8327863824701e5",
+      "shortSha": "cce53c1",
+      "message": "Update PostgreSQL schema inventory test for VoI",
+      "repository": "velity-app/backend",
+      "url": "https://github.com/velity-app/backend/commit/cce53c1d7baaa4e2afaf3eeef8327863824701e5",
+      "date": "2026-11-30T17:00:55Z"
+    },
+    {
+      "sha": "15b9a4b6e85fae6857243fb814b2c3099e0448ff",
+      "shortSha": "15b9a4b",
+      "message": "Add APNs VoIP delivery and accept iOS media aga",
+      "repository": "velity-app/backend",
+      "url": "https://github.com/velity-app/backend/commit/15b9a4b6e85fae6857243fb814b2c3099e0448ff",
+      "date": "2026-11-30T16:49:23Z"
     }
   ]
 }
