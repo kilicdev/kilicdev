@@ -6,23 +6,23 @@
   "following": 180,
   "totalRepos": 75,
   "publicRepos": 34,
-  "totalStars": 267,
+  "totalStars": 268,
   "organizationCount": 11,
-  "commitCount": 1592,
-  "publicCommitCount": 348,
-  "privateCommitCount": 1244,
-  "refreshedAt": "2026-12-01T02:16:04.553Z",
+  "commitCount": 1607,
+  "publicCommitCount": 349,
+  "privateCommitCount": 1258,
+  "refreshedAt": "2026-12-01T22:42:55.668Z",
   "repositories": [
     {
       "name": "kilic.db",
       "fullName": "kilicdev/kilic.db",
       "language": "TypeScript",
-      "stars": 35,
+      "stars": 36,
       "forks": 0,
       "watchers": 0,
       "openIssues": 0,
       "private": false,
-      "updatedAt": "2026-11-28T06:28:41Z",
+      "updatedAt": "2026-12-01T10:39:17Z",
       "pushedAt": "2026-06-04T18:41:11Z",
       "url": "https://github.com/kilicdev/kilic.db"
     },
@@ -75,7 +75,7 @@
       "openIssues": 0,
       "private": true,
       "updatedAt": "2026-11-17T14:02:55Z",
-      "pushedAt": "2026-11-30T17:48:30Z",
+      "pushedAt": "2026-12-01T22:36:29Z",
       "url": "https://github.com/velity-app/mobile"
     }
   ],
@@ -123,44 +123,44 @@
   ],
   "commits": [
     {
-      "sha": "136713d762fe7c120ed10d7efc6d4202aec9ff88",
-      "shortSha": "136713d",
-      "message": "Keep session context hints independent of group",
-      "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/136713d762fe7c120ed10d7efc6d4202aec9ff88",
-      "date": "2026-11-30T20:55:59Z"
+      "sha": "2d52de1454ce50faa43e9161b14ed34c50c5354c",
+      "shortSha": "2d52de1",
+      "message": "Merge branch 'dev' into main",
+      "repository": "velity-app/mobile",
+      "url": "https://github.com/velity-app/mobile/commit/2d52de1454ce50faa43e9161b14ed34c50c5354c",
+      "date": "2026-12-01T22:14:22Z"
     },
     {
-      "sha": "99426f5211820824cd7662797ea7487ee736084f",
-      "shortSha": "99426f5",
-      "message": "Reduce query compilation and chat event index c",
-      "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/99426f5211820824cd7662797ea7487ee736084f",
-      "date": "2026-11-30T20:36:34Z"
+      "sha": "fc48e6636e3632c961a450793e857ba9d59e7115",
+      "shortSha": "fc48e66",
+      "message": "fix(android): match missing avatar fallback tin",
+      "repository": "velity-app/mobile",
+      "url": "https://github.com/velity-app/mobile/commit/fc48e6636e3632c961a450793e857ba9d59e7115",
+      "date": "2026-12-01T21:28:03Z"
     },
     {
-      "sha": "2e8d802c9df8b6566d2c2c9a2d4380881d232f96",
-      "shortSha": "2e8d802",
-      "message": "Bound chat transport storage while preserving m",
+      "sha": "1489af136a362289c2bbbaad45cdfe9e7197a1c4",
+      "shortSha": "1489af1",
+      "message": "fix(backend): map group and story abuse events",
       "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/2e8d802c9df8b6566d2c2c9a2d4380881d232f96",
-      "date": "2026-11-30T19:59:32Z"
+      "url": "https://github.com/velity-app/backend/commit/1489af136a362289c2bbbaad45cdfe9e7197a1c4",
+      "date": "2026-12-01T21:18:03Z"
     },
     {
-      "sha": "cce53c1d7baaa4e2afaf3eeef8327863824701e5",
-      "shortSha": "cce53c1",
-      "message": "Update PostgreSQL schema inventory test for VoI",
-      "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/cce53c1d7baaa4e2afaf3eeef8327863824701e5",
-      "date": "2026-11-30T17:00:55Z"
+      "sha": "d9934b7a0a2c1dae1d1d4c4c8cc8dd0523fbd733",
+      "shortSha": "d9934b7",
+      "message": "feat(mobile): keep dismissed requests acceptabl",
+      "repository": "velity-app/mobile",
+      "url": "https://github.com/velity-app/mobile/commit/d9934b7a0a2c1dae1d1d4c4c8cc8dd0523fbd733",
+      "date": "2026-12-01T21:03:10Z"
     },
     {
-      "sha": "15b9a4b6e85fae6857243fb814b2c3099e0448ff",
-      "shortSha": "15b9a4b",
-      "message": "Add APNs VoIP delivery and accept iOS media aga",
+      "sha": "cfaca49e86bf41d6b067f381fca90d3030a4e5ce",
+      "shortSha": "cfaca49",
+      "message": "feat(backend): use timeout for abuse/flood/foll",
       "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/15b9a4b6e85fae6857243fb814b2c3099e0448ff",
-      "date": "2026-11-30T16:49:23Z"
+      "url": "https://github.com/velity-app/backend/commit/cfaca49e86bf41d6b067f381fca90d3030a4e5ce",
+      "date": "2026-12-01T21:00:47Z"
     }
   ]
 }
