@@ -2,16 +2,16 @@
   "username": "kilicdev",
   "name": "Kılıç Sarsılmaz",
   "bio": "Software Architect & Senior Full Stack Engineer",
-  "followers": 981,
+  "followers": 980,
   "following": 180,
   "totalRepos": 75,
   "publicRepos": 34,
   "totalStars": 268,
   "organizationCount": 11,
-  "commitCount": 1607,
-  "publicCommitCount": 349,
-  "privateCommitCount": 1258,
-  "refreshedAt": "2026-12-01T22:42:55.668Z",
+  "commitCount": 1617,
+  "publicCommitCount": 350,
+  "privateCommitCount": 1267,
+  "refreshedAt": "2026-12-02T21:39:50.857Z",
   "repositories": [
     {
       "name": "kilic.db",
@@ -75,7 +75,7 @@
       "openIssues": 0,
       "private": true,
       "updatedAt": "2026-11-17T14:02:55Z",
-      "pushedAt": "2026-12-01T22:36:29Z",
+      "pushedAt": "2026-12-01T22:56:17Z",
       "url": "https://github.com/velity-app/mobile"
     }
   ],
@@ -123,6 +123,30 @@
   ],
   "commits": [
     {
+      "sha": "9e88329e86fbfa07a849671ead0e413306b0c4e3",
+      "shortSha": "9e88329",
+      "message": "Merge branch 'dev' into main",
+      "repository": "velity-app/mobile",
+      "url": "https://github.com/velity-app/mobile/commit/9e88329e86fbfa07a849671ead0e413306b0c4e3",
+      "date": "2026-12-01T22:56:14Z"
+    },
+    {
+      "sha": "e9e01358f0d9781c7b3db8357550dd16b78f4951",
+      "shortSha": "e9e0135",
+      "message": "refactor(release): harden scheduled store cron",
+      "repository": "velity-app/mobile",
+      "url": "https://github.com/velity-app/mobile/commit/e9e01358f0d9781c7b3db8357550dd16b78f4951",
+      "date": "2026-12-01T22:34:54Z"
+    },
+    {
+      "sha": "7d681c7ae0c261542ead54f49e8275f6a40c5083",
+      "shortSha": "7d681c7",
+      "message": "feat(release): autofill default whatsNew and re",
+      "repository": "velity-app/mobile",
+      "url": "https://github.com/velity-app/mobile/commit/7d681c7ae0c261542ead54f49e8275f6a40c5083",
+      "date": "2026-12-01T22:22:01Z"
+    },
+    {
       "sha": "2d52de1454ce50faa43e9161b14ed34c50c5354c",
       "shortSha": "2d52de1",
       "message": "Merge branch 'dev' into main",
@@ -137,30 +161,6 @@
       "repository": "velity-app/mobile",
       "url": "https://github.com/velity-app/mobile/commit/fc48e6636e3632c961a450793e857ba9d59e7115",
       "date": "2026-12-01T21:28:03Z"
-    },
-    {
-      "sha": "1489af136a362289c2bbbaad45cdfe9e7197a1c4",
-      "shortSha": "1489af1",
-      "message": "fix(backend): map group and story abuse events",
-      "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/1489af136a362289c2bbbaad45cdfe9e7197a1c4",
-      "date": "2026-12-01T21:18:03Z"
-    },
-    {
-      "sha": "d9934b7a0a2c1dae1d1d4c4c8cc8dd0523fbd733",
-      "shortSha": "d9934b7",
-      "message": "feat(mobile): keep dismissed requests acceptabl",
-      "repository": "velity-app/mobile",
-      "url": "https://github.com/velity-app/mobile/commit/d9934b7a0a2c1dae1d1d4c4c8cc8dd0523fbd733",
-      "date": "2026-12-01T21:03:10Z"
-    },
-    {
-      "sha": "cfaca49e86bf41d6b067f381fca90d3030a4e5ce",
-      "shortSha": "cfaca49",
-      "message": "feat(backend): use timeout for abuse/flood/foll",
-      "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/cfaca49e86bf41d6b067f381fca90d3030a4e5ce",
-      "date": "2026-12-01T21:00:47Z"
     }
   ]
 }
