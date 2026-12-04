@@ -2,16 +2,16 @@
   "username": "kilicdev",
   "name": "Kılıç Sarsılmaz",
   "bio": "Software Architect & Senior Full Stack Engineer",
-  "followers": 980,
-  "following": 180,
+  "followers": 983,
+  "following": 179,
   "totalRepos": 75,
   "publicRepos": 34,
   "totalStars": 268,
   "organizationCount": 11,
-  "commitCount": 1617,
-  "publicCommitCount": 350,
-  "privateCommitCount": 1267,
-  "refreshedAt": "2026-12-02T21:39:50.857Z",
+  "commitCount": 1630,
+  "publicCommitCount": 352,
+  "privateCommitCount": 1278,
+  "refreshedAt": "2026-12-04T01:08:42.397Z",
   "repositories": [
     {
       "name": "kilic.db",
@@ -62,7 +62,7 @@
       "openIssues": 0,
       "private": false,
       "updatedAt": "2026-11-23T18:22:33Z",
-      "pushedAt": "2026-11-13T14:00:59Z",
+      "pushedAt": "2026-12-02T22:44:20Z",
       "url": "https://github.com/kilicdev/wa-guard"
     },
     {
@@ -75,7 +75,7 @@
       "openIssues": 0,
       "private": true,
       "updatedAt": "2026-11-17T14:02:55Z",
-      "pushedAt": "2026-12-01T22:56:17Z",
+      "pushedAt": "2026-12-03T01:59:16Z",
       "url": "https://github.com/velity-app/mobile"
     }
   ],
@@ -123,44 +123,44 @@
   ],
   "commits": [
     {
-      "sha": "9e88329e86fbfa07a849671ead0e413306b0c4e3",
-      "shortSha": "9e88329",
+      "sha": "c9ed57e691c0bc464203678d59d1b3bbfb9b16af",
+      "shortSha": "c9ed57e",
       "message": "Merge branch 'dev' into main",
       "repository": "velity-app/mobile",
-      "url": "https://github.com/velity-app/mobile/commit/9e88329e86fbfa07a849671ead0e413306b0c4e3",
-      "date": "2026-12-01T22:56:14Z"
+      "url": "https://github.com/velity-app/mobile/commit/c9ed57e691c0bc464203678d59d1b3bbfb9b16af",
+      "date": "2026-12-03T01:59:14Z"
     },
     {
-      "sha": "e9e01358f0d9781c7b3db8357550dd16b78f4951",
-      "shortSha": "e9e0135",
-      "message": "refactor(release): harden scheduled store cron",
+      "sha": "966f6c8126a1084e1c5033ae695b7a249df1cd37",
+      "shortSha": "966f6c8",
+      "message": "fix(release): supersede or defer older in-revie",
       "repository": "velity-app/mobile",
-      "url": "https://github.com/velity-app/mobile/commit/e9e01358f0d9781c7b3db8357550dd16b78f4951",
-      "date": "2026-12-01T22:34:54Z"
+      "url": "https://github.com/velity-app/mobile/commit/966f6c8126a1084e1c5033ae695b7a249df1cd37",
+      "date": "2026-12-03T01:38:28Z"
     },
     {
-      "sha": "7d681c7ae0c261542ead54f49e8275f6a40c5083",
-      "shortSha": "7d681c7",
-      "message": "feat(release): autofill default whatsNew and re",
-      "repository": "velity-app/mobile",
-      "url": "https://github.com/velity-app/mobile/commit/7d681c7ae0c261542ead54f49e8275f6a40c5083",
-      "date": "2026-12-01T22:22:01Z"
-    },
-    {
-      "sha": "2d52de1454ce50faa43e9161b14ed34c50c5354c",
-      "shortSha": "2d52de1",
+      "sha": "3459dba884b39a4175f6bf90640ee0ab9af5d14e",
+      "shortSha": "3459dba",
       "message": "Merge branch 'dev' into main",
       "repository": "velity-app/mobile",
-      "url": "https://github.com/velity-app/mobile/commit/2d52de1454ce50faa43e9161b14ed34c50c5354c",
-      "date": "2026-12-01T22:14:22Z"
+      "url": "https://github.com/velity-app/mobile/commit/3459dba884b39a4175f6bf90640ee0ab9af5d14e",
+      "date": "2026-12-03T01:33:52Z"
     },
     {
-      "sha": "fc48e6636e3632c961a450793e857ba9d59e7115",
-      "shortSha": "fc48e66",
-      "message": "fix(android): match missing avatar fallback tin",
+      "sha": "c79113ce52294b969894c747321afef2571874ee",
+      "shortSha": "c79113c",
+      "message": "fix(mobile): harden call notifications, respons",
       "repository": "velity-app/mobile",
-      "url": "https://github.com/velity-app/mobile/commit/fc48e6636e3632c961a450793e857ba9d59e7115",
-      "date": "2026-12-01T21:28:03Z"
+      "url": "https://github.com/velity-app/mobile/commit/c79113ce52294b969894c747321afef2571874ee",
+      "date": "2026-12-03T01:12:46Z"
+    },
+    {
+      "sha": "0b29f360b6fb0a440bb3555ccf77a82d7f2c919f",
+      "shortSha": "0b29f36",
+      "message": "Merge branch 'dev' into main",
+      "repository": "velity-app/mobile",
+      "url": "https://github.com/velity-app/mobile/commit/0b29f360b6fb0a440bb3555ccf77a82d7f2c919f",
+      "date": "2026-12-03T00:23:28Z"
     }
   ]
 }
