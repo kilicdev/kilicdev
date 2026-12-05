@@ -8,10 +8,10 @@
   "publicRepos": 34,
   "totalStars": 268,
   "organizationCount": 11,
-  "commitCount": 1653,
-  "publicCommitCount": 355,
-  "privateCommitCount": 1298,
-  "refreshedAt": "2026-12-05T07:53:41.999Z",
+  "commitCount": 1657,
+  "publicCommitCount": 356,
+  "privateCommitCount": 1301,
+  "refreshedAt": "2026-12-05T17:15:42.594Z",
   "repositories": [
     {
       "name": "game-contracts",
@@ -123,6 +123,30 @@
   ],
   "commits": [
     {
+      "sha": "a75d64504a53e52543116a4f662fff70b8d95c78",
+      "shortSha": "a75d645",
+      "message": "feat(backend): enforce typing min dwell, max du",
+      "repository": "velity-app/backend",
+      "url": "https://github.com/velity-app/backend/commit/a75d64504a53e52543116a4f662fff70b8d95c78",
+      "date": "2026-12-05T17:00:52Z"
+    },
+    {
+      "sha": "b58262267a5166826013113159ca2ab3b3be5e00",
+      "shortSha": "b582622",
+      "message": "fix(backend): resolve group conversation avatar",
+      "repository": "velity-app/backend",
+      "url": "https://github.com/velity-app/backend/commit/b58262267a5166826013113159ca2ab3b3be5e00",
+      "date": "2026-12-05T15:51:23Z"
+    },
+    {
+      "sha": "7a1c413d338e6ad9504441b09fd1f51bd73e44e3",
+      "shortSha": "7a1c413",
+      "message": "feat(backend): add note cursor pagination, stru",
+      "repository": "velity-app/backend",
+      "url": "https://github.com/velity-app/backend/commit/7a1c413d338e6ad9504441b09fd1f51bd73e44e3",
+      "date": "2026-12-05T15:40:10Z"
+    },
+    {
       "sha": "f9ba5195650ae1e079b658844f41b9a0c78dc935",
       "shortSha": "f9ba519",
       "message": "fix(backend): set Resend and mail sender to nor",
@@ -137,30 +161,6 @@
       "repository": "velity-app/game-backend",
       "url": "https://github.com/velity-app/game-backend/commit/fa2ab50220da47e112efa1d9d9da510309ea45b5",
       "date": "2026-12-05T01:39:47Z"
-    },
-    {
-      "sha": "e97e39e5989196c4c675bea5458faeb29dc3746d",
-      "shortSha": "e97e39e",
-      "message": "feat(backend): schema 20 allowNotesFrom privacy",
-      "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/e97e39e5989196c4c675bea5458faeb29dc3746d",
-      "date": "2026-12-05T01:39:40Z"
-    },
-    {
-      "sha": "3387ef0e4dc52ace5728df2983dc9bd13b46a34f",
-      "shortSha": "3387ef0",
-      "message": "feat(contracts): add allowNotesFrom privacy set",
-      "repository": "velity-app/contracts",
-      "url": "https://github.com/velity-app/contracts/commit/3387ef0e4dc52ace5728df2983dc9bd13b46a34f",
-      "date": "2026-12-05T01:39:24Z"
-    },
-    {
-      "sha": "15a8c9050af63b63ca1665d4d28fe5cd2f6001fe",
-      "shortSha": "15a8c90",
-      "message": "Render distinct fitted avatars and animate the",
-      "repository": "velity-app/game-client",
-      "url": "https://github.com/velity-app/game-client/commit/15a8c9050af63b63ca1665d4d28fe5cd2f6001fe",
-      "date": "2026-12-05T01:39:07Z"
     }
   ]
 }
