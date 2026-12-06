@@ -2,16 +2,16 @@
   "username": "kilicdev",
   "name": "Kılıç Sarsılmaz",
   "bio": "Software Architect & Senior Full Stack Engineer",
-  "followers": 982,
+  "followers": 981,
   "following": 179,
   "totalRepos": 78,
   "publicRepos": 34,
   "totalStars": 268,
   "organizationCount": 11,
-  "commitCount": 1657,
-  "publicCommitCount": 356,
-  "privateCommitCount": 1301,
-  "refreshedAt": "2026-12-05T17:15:42.594Z",
+  "commitCount": 1665,
+  "publicCommitCount": 357,
+  "privateCommitCount": 1308,
+  "refreshedAt": "2026-12-06T01:43:35.199Z",
   "repositories": [
     {
       "name": "game-contracts",
@@ -123,6 +123,22 @@
   ],
   "commits": [
     {
+      "sha": "0dd8bc3738c58d39691002112fc2c399b59795fb",
+      "shortSha": "0dd8bc3",
+      "message": "Merge branch 'dev' into main",
+      "repository": "velity-app/mobile",
+      "url": "https://github.com/velity-app/mobile/commit/0dd8bc3738c58d39691002112fc2c399b59795fb",
+      "date": "2026-12-05T17:25:43Z"
+    },
+    {
+      "sha": "a41d9813d98debf1d88752539f7499a664902923",
+      "shortSha": "a41d981",
+      "message": "fix(mobile): stabilize outgoing typing dwell an",
+      "repository": "velity-app/mobile",
+      "url": "https://github.com/velity-app/mobile/commit/a41d9813d98debf1d88752539f7499a664902923",
+      "date": "2026-12-05T17:01:02Z"
+    },
+    {
       "sha": "a75d64504a53e52543116a4f662fff70b8d95c78",
       "shortSha": "a75d645",
       "message": "feat(backend): enforce typing min dwell, max du",
@@ -131,36 +147,20 @@
       "date": "2026-12-05T17:00:52Z"
     },
     {
+      "sha": "81510c92d7e044e6425a82d63721ffe810c0b4b2",
+      "shortSha": "81510c9",
+      "message": "fix(android): enforce notification id and avata",
+      "repository": "velity-app/mobile",
+      "url": "https://github.com/velity-app/mobile/commit/81510c92d7e044e6425a82d63721ffe810c0b4b2",
+      "date": "2026-12-05T15:59:27Z"
+    },
+    {
       "sha": "b58262267a5166826013113159ca2ab3b3be5e00",
       "shortSha": "b582622",
       "message": "fix(backend): resolve group conversation avatar",
       "repository": "velity-app/backend",
       "url": "https://github.com/velity-app/backend/commit/b58262267a5166826013113159ca2ab3b3be5e00",
       "date": "2026-12-05T15:51:23Z"
-    },
-    {
-      "sha": "7a1c413d338e6ad9504441b09fd1f51bd73e44e3",
-      "shortSha": "7a1c413",
-      "message": "feat(backend): add note cursor pagination, stru",
-      "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/7a1c413d338e6ad9504441b09fd1f51bd73e44e3",
-      "date": "2026-12-05T15:40:10Z"
-    },
-    {
-      "sha": "f9ba5195650ae1e079b658844f41b9a0c78dc935",
-      "shortSha": "f9ba519",
-      "message": "fix(backend): set Resend and mail sender to nor",
-      "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/f9ba5195650ae1e079b658844f41b9a0c78dc935",
-      "date": "2026-12-05T01:46:23Z"
-    },
-    {
-      "sha": "fa2ab50220da47e112efa1d9d9da510309ea45b5",
-      "shortSha": "fa2ab50",
-      "message": "Store separate fitted wardrobes for each avatar",
-      "repository": "velity-app/game-backend",
-      "url": "https://github.com/velity-app/game-backend/commit/fa2ab50220da47e112efa1d9d9da510309ea45b5",
-      "date": "2026-12-05T01:39:47Z"
     }
   ]
 }
