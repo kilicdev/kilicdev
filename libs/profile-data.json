@@ -2,16 +2,16 @@
   "username": "kilicdev",
   "name": "Kılıç Sarsılmaz",
   "bio": "Software Architect & Senior Full Stack Engineer",
-  "followers": 982,
-  "following": 179,
+  "followers": 981,
+  "following": 180,
   "totalRepos": 78,
   "publicRepos": 34,
   "totalStars": 270,
   "organizationCount": 11,
-  "commitCount": 1675,
-  "publicCommitCount": 364,
-  "privateCommitCount": 1311,
-  "refreshedAt": "2026-12-09T17:57:54.283Z",
+  "commitCount": 1691,
+  "publicCommitCount": 365,
+  "privateCommitCount": 1326,
+  "refreshedAt": "2026-12-10T08:51:37.612Z",
   "repositories": [
     {
       "name": "game-backend",
@@ -123,44 +123,44 @@
   ],
   "commits": [
     {
-      "sha": "0f1e1512b0ecab24a01a2390409801a64d15fdab",
-      "shortSha": "0f1e151",
-      "message": "fix(backend): align database bootstrap and rele",
-      "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/0f1e1512b0ecab24a01a2390409801a64d15fdab",
-      "date": "2026-12-07T23:42:53Z"
-    },
-    {
-      "sha": "2e2d9816ff1db7237823dcec69096d32de4b470d",
-      "shortSha": "2e2d981",
-      "message": "feat(backend): harden durable jobs, media proce",
-      "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/2e2d9816ff1db7237823dcec69096d32de4b470d",
-      "date": "2026-12-07T23:21:39Z"
-    },
-    {
-      "sha": "c08e0f23e4bb610a6cba9e918d053418b581f76b",
-      "shortSha": "c08e0f2",
-      "message": "feat(contracts): describe post publication and",
-      "repository": "velity-app/contracts",
-      "url": "https://github.com/velity-app/contracts/commit/c08e0f23e4bb610a6cba9e918d053418b581f76b",
-      "date": "2026-12-07T23:20:26Z"
-    },
-    {
-      "sha": "0dd8bc3738c58d39691002112fc2c399b59795fb",
-      "shortSha": "0dd8bc3",
-      "message": "Merge branch 'dev' into main",
+      "sha": "fef1501b3f66abd3e3bbc77d2e539d59c3eede6e",
+      "shortSha": "fef1501",
+      "message": "Merge pull request #96 from velity-app/dev",
       "repository": "velity-app/mobile",
-      "url": "https://github.com/velity-app/mobile/commit/0dd8bc3738c58d39691002112fc2c399b59795fb",
-      "date": "2026-12-05T17:25:43Z"
+      "url": "https://github.com/velity-app/mobile/commit/fef1501b3f66abd3e3bbc77d2e539d59c3eede6e",
+      "date": "2026-12-09T22:50:09Z"
     },
     {
-      "sha": "a41d9813d98debf1d88752539f7499a664902923",
-      "shortSha": "a41d981",
-      "message": "fix(mobile): stabilize outgoing typing dwell an",
-      "repository": "velity-app/mobile",
-      "url": "https://github.com/velity-app/mobile/commit/a41d9813d98debf1d88752539f7499a664902923",
-      "date": "2026-12-05T17:01:02Z"
+      "sha": "73b8b2fceaea51462e25b44997c8110d6f03338f",
+      "shortSha": "73b8b2f",
+      "message": "fix(cover): strip broken DramaBox @w=... suffix",
+      "repository": "dramalar/scraper-bot",
+      "url": "https://github.com/dramalar/scraper-bot/commit/73b8b2fceaea51462e25b44997c8110d6f03338f",
+      "date": "2026-12-09T21:19:29Z"
+    },
+    {
+      "sha": "eb995c0d6025f6665c1bf7f989e1973e04a69852",
+      "shortSha": "eb995c0",
+      "message": "feat(pruning): set thresholds to 100 unique / 2",
+      "repository": "dramalar/backend",
+      "url": "https://github.com/dramalar/backend/commit/eb995c0d6025f6665c1bf7f989e1973e04a69852",
+      "date": "2026-12-09T21:10:49Z"
+    },
+    {
+      "sha": "a09c8d2bedaed0d62e0b6ae0efb39fdb08dd2575",
+      "shortSha": "a09c8d2",
+      "message": "fix(pruning): remove broken paywallHits gate an",
+      "repository": "dramalar/backend",
+      "url": "https://github.com/dramalar/backend/commit/a09c8d2bedaed0d62e0b6ae0efb39fdb08dd2575",
+      "date": "2026-12-09T21:04:19Z"
+    },
+    {
+      "sha": "bc6f1a2cc32a1651cc63344d209461d1c2bd6aa1",
+      "shortSha": "bc6f1a2",
+      "message": "test(backend): expect the schema 25 migration s",
+      "repository": "velity-app/backend",
+      "url": "https://github.com/velity-app/backend/commit/bc6f1a2cc32a1651cc63344d209461d1c2bd6aa1",
+      "date": "2026-12-09T20:58:56Z"
     }
   ]
 }
