@@ -2,17 +2,56 @@
   "username": "kilicdev",
   "name": "Kılıç Sarsılmaz",
   "bio": "Software Architect & Senior Full Stack Engineer",
-  "followers": 975,
+  "followers": 976,
   "following": 180,
   "totalRepos": 78,
   "publicRepos": 34,
-  "totalStars": 274,
+  "totalStars": 277,
   "organizationCount": 11,
-  "commitCount": 1747,
-  "publicCommitCount": 374,
-  "privateCommitCount": 1373,
-  "refreshedAt": "2026-12-16T21:07:58.902Z",
+  "commitCount": 1749,
+  "publicCommitCount": 375,
+  "privateCommitCount": 1374,
+  "refreshedAt": "2026-12-17T05:57:39.516Z",
   "repositories": [
+    {
+      "name": "game-client",
+      "fullName": "velity-app/game-client",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "private": true,
+      "updatedAt": "2026-12-17T03:24:50Z",
+      "pushedAt": "2026-12-12T18:40:18Z",
+      "url": "https://github.com/velity-app/game-client"
+    },
+    {
+      "name": "game-backend",
+      "fullName": "velity-app/game-backend",
+      "language": "Rust",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "private": true,
+      "updatedAt": "2026-12-17T03:24:45Z",
+      "pushedAt": "2026-12-12T18:43:19Z",
+      "url": "https://github.com/velity-app/game-backend"
+    },
+    {
+      "name": "game-contracts",
+      "fullName": "velity-app/game-contracts",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "private": true,
+      "updatedAt": "2026-12-17T03:24:31Z",
+      "pushedAt": "2026-12-12T18:39:16Z",
+      "url": "https://github.com/velity-app/game-contracts"
+    },
     {
       "name": "actions_flash",
       "fullName": "kilicdev/actions_flash",
@@ -27,19 +66,6 @@
       "url": "https://github.com/kilicdev/actions_flash"
     },
     {
-      "name": "game-contracts",
-      "fullName": "velity-app/game-contracts",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "private": true,
-      "updatedAt": "2026-12-12T16:24:02Z",
-      "pushedAt": "2026-12-12T18:39:16Z",
-      "url": "https://github.com/velity-app/game-contracts"
-    },
-    {
       "name": "kilic.db",
       "fullName": "kilicdev/kilic.db",
       "language": "TypeScript",
@@ -51,32 +77,6 @@
       "updatedAt": "2026-12-12T14:07:47Z",
       "pushedAt": "2026-06-04T18:41:11Z",
       "url": "https://github.com/kilicdev/kilic.db"
-    },
-    {
-      "name": "game-backend",
-      "fullName": "velity-app/game-backend",
-      "language": "Rust",
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "private": true,
-      "updatedAt": "2026-12-08T01:53:25Z",
-      "pushedAt": "2026-12-12T18:43:19Z",
-      "url": "https://github.com/velity-app/game-backend"
-    },
-    {
-      "name": "game-client",
-      "fullName": "velity-app/game-client",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "private": true,
-      "updatedAt": "2026-12-08T01:53:12Z",
-      "pushedAt": "2026-12-12T18:40:18Z",
-      "url": "https://github.com/velity-app/game-client"
     }
   ],
   "organizations": [
@@ -85,8 +85,8 @@
       "name": "velity-app",
       "avatarUrl": "https://avatars.githubusercontent.com/u/326901432?v=4",
       "url": "https://api.github.com/orgs/velity-app",
-      "lastUpdatedAt": "2026-12-12T16:24:02Z",
-      "latestRepository": "game-contracts"
+      "lastUpdatedAt": "2026-12-17T03:24:50Z",
+      "latestRepository": "game-client"
     },
     {
       "login": "dramalar",
@@ -123,6 +123,14 @@
   ],
   "commits": [
     {
+      "sha": "2645202e99fcb51182ef7fa88f8132ba4e4d874c",
+      "shortSha": "2645202",
+      "message": "Retry deferred series and providers after bound",
+      "repository": "dramalar/scraper-bot",
+      "url": "https://github.com/dramalar/scraper-bot/commit/2645202e99fcb51182ef7fa88f8132ba4e4d874c",
+      "date": "2026-12-16T23:15:12Z"
+    },
+    {
       "sha": "16bdfbeb7036b740a816b70234042ab8aa78b57b",
       "shortSha": "16bdfbe",
       "message": "Bound catalog memory on the Eco worker",
@@ -153,14 +161,6 @@
       "repository": "dramalar/scraper-bot",
       "url": "https://github.com/dramalar/scraper-bot/commit/0afcc31d34ead1da9a30a26ac7eef0bac2ac4a1d",
       "date": "2026-12-15T23:11:31Z"
-    },
-    {
-      "sha": "c1cb5ad09ce7ca71c9257fc498700dda2e66cc4c",
-      "shortSha": "c1cb5ad",
-      "message": "Recheck call privacy before push and verify the",
-      "repository": "velity-app/backend",
-      "url": "https://github.com/velity-app/backend/commit/c1cb5ad09ce7ca71c9257fc498700dda2e66cc4c",
-      "date": "2026-12-13T11:19:41Z"
     }
   ]
 }
