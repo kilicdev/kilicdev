@@ -6,13 +6,26 @@
   "following": 180,
   "totalRepos": 78,
   "publicRepos": 34,
-  "totalStars": 277,
+  "totalStars": 279,
   "organizationCount": 11,
-  "commitCount": 1751,
-  "publicCommitCount": 377,
+  "commitCount": 1752,
+  "publicCommitCount": 378,
   "privateCommitCount": 1374,
-  "refreshedAt": "2026-12-17T20:35:44.746Z",
+  "refreshedAt": "2026-12-18T05:29:09.921Z",
   "repositories": [
+    {
+      "name": "kilic.db",
+      "fullName": "kilicdev/kilic.db",
+      "language": "TypeScript",
+      "stars": 42,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "private": false,
+      "updatedAt": "2026-12-18T00:04:07Z",
+      "pushedAt": "2026-06-04T18:41:11Z",
+      "url": "https://github.com/kilicdev/kilic.db"
+    },
     {
       "name": "game-client",
       "fullName": "velity-app/game-client",
@@ -64,19 +77,6 @@
       "updatedAt": "2026-12-15T22:53:20Z",
       "pushedAt": "2026-10-18T09:48:13Z",
       "url": "https://github.com/kilicdev/actions_flash"
-    },
-    {
-      "name": "kilic.db",
-      "fullName": "kilicdev/kilic.db",
-      "language": "TypeScript",
-      "stars": 40,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "private": false,
-      "updatedAt": "2026-12-12T14:07:47Z",
-      "pushedAt": "2026-06-04T18:41:11Z",
-      "url": "https://github.com/kilicdev/kilic.db"
     }
   ],
   "organizations": [
