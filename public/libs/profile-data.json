@@ -4,15 +4,41 @@
   "bio": "Software Architect & Senior Full Stack Engineer",
   "followers": 979,
   "following": 180,
-  "totalRepos": 78,
+  "totalRepos": 80,
   "publicRepos": 34,
   "totalStars": 280,
   "organizationCount": 11,
-  "commitCount": 1756,
-  "publicCommitCount": 382,
+  "commitCount": 1760,
+  "publicCommitCount": 386,
   "privateCommitCount": 1374,
-  "refreshedAt": "2026-12-19T14:15:25.486Z",
+  "refreshedAt": "2026-12-19T19:51:39.015Z",
   "repositories": [
+    {
+      "name": "velity-bot-node",
+      "fullName": "velity-app/velity-bot-node",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "private": false,
+      "updatedAt": "2026-12-19T17:24:27Z",
+      "pushedAt": "2026-12-19T17:48:35Z",
+      "url": "https://github.com/velity-app/velity-bot-node"
+    },
+    {
+      "name": "bot",
+      "fullName": "velity-app/bot",
+      "language": "",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "private": true,
+      "updatedAt": "2026-12-19T15:17:54Z",
+      "pushedAt": "2026-12-19T15:17:54Z",
+      "url": "https://github.com/velity-app/bot"
+    },
     {
       "name": "kilic.db",
       "fullName": "kilicdev/kilic.db",
@@ -51,32 +77,6 @@
       "updatedAt": "2026-12-17T03:24:45Z",
       "pushedAt": "2026-12-12T18:43:19Z",
       "url": "https://github.com/velity-app/game-backend"
-    },
-    {
-      "name": "game-contracts",
-      "fullName": "velity-app/game-contracts",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "private": true,
-      "updatedAt": "2026-12-17T03:24:31Z",
-      "pushedAt": "2026-12-12T18:39:16Z",
-      "url": "https://github.com/velity-app/game-contracts"
-    },
-    {
-      "name": "actions_flash",
-      "fullName": "kilicdev/actions_flash",
-      "language": "C",
-      "stars": 5,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "private": false,
-      "updatedAt": "2026-12-15T22:53:20Z",
-      "pushedAt": "2026-10-18T09:48:13Z",
-      "url": "https://github.com/kilicdev/actions_flash"
     }
   ],
   "organizations": [
@@ -85,8 +85,8 @@
       "name": "velity-app",
       "avatarUrl": "https://avatars.githubusercontent.com/u/326901432?v=4",
       "url": "https://api.github.com/orgs/velity-app",
-      "lastUpdatedAt": "2026-12-17T03:24:50Z",
-      "latestRepository": "game-client"
+      "lastUpdatedAt": "2026-12-19T17:24:27Z",
+      "latestRepository": "velity-bot-node"
     },
     {
       "login": "dramalar",
@@ -123,6 +123,30 @@
   ],
   "commits": [
     {
+      "sha": "f5e351624047ff3a86bfd1f16ab0ec043439dab7",
+      "shortSha": "f5e3516",
+      "message": "feat!: publish velity with typed event listener",
+      "repository": "velity-app/velity-bot-node",
+      "url": "https://github.com/velity-app/velity-bot-node/commit/f5e351624047ff3a86bfd1f16ab0ec043439dab7",
+      "date": "2026-12-19T17:46:15Z"
+    },
+    {
+      "sha": "0e6ce699c195d66cd221431392ebc6df9cb06493",
+      "shortSha": "0e6ce69",
+      "message": "ci: tolerate delayed npm publication and declar",
+      "repository": "velity-app/velity-bot-node",
+      "url": "https://github.com/velity-app/velity-bot-node/commit/0e6ce699c195d66cd221431392ebc6df9cb06493",
+      "date": "2026-12-19T17:31:54Z"
+    },
+    {
+      "sha": "9ab22f745d54532d7a122ce003dae9f7ca3a5064",
+      "shortSha": "9ab22f7",
+      "message": "feat: release the Velity Bot SDK for Node.js",
+      "repository": "velity-app/velity-bot-node",
+      "url": "https://github.com/velity-app/velity-bot-node/commit/9ab22f745d54532d7a122ce003dae9f7ca3a5064",
+      "date": "2026-12-19T17:24:21Z"
+    },
+    {
       "sha": "2645202e99fcb51182ef7fa88f8132ba4e4d874c",
       "shortSha": "2645202",
       "message": "Retry deferred series and providers after bound",
@@ -137,30 +161,6 @@
       "repository": "dramalar/scraper-bot",
       "url": "https://github.com/dramalar/scraper-bot/commit/16bdfbeb7036b740a816b70234042ab8aa78b57b",
       "date": "2026-12-16T00:17:02Z"
-    },
-    {
-      "sha": "9637de3f17b5cd5b63b98dd34b60383bfb2d9685",
-      "shortSha": "9637de3",
-      "message": "Load FFmpeg runtime libraries from the Heroku a",
-      "repository": "dramalar/scraper-bot",
-      "url": "https://github.com/dramalar/scraper-bot/commit/9637de3f17b5cd5b63b98dd34b60383bfb2d9685",
-      "date": "2026-12-15T23:24:23Z"
-    },
-    {
-      "sha": "cceba2e40201c2386dfcc61bc99375885903e2fe",
-      "shortSha": "cceba2e",
-      "message": "Deploy tested main pushes directly to Heroku",
-      "repository": "dramalar/scraper-bot",
-      "url": "https://github.com/dramalar/scraper-bot/commit/cceba2e40201c2386dfcc61bc99375885903e2fe",
-      "date": "2026-12-15T23:18:48Z"
-    },
-    {
-      "sha": "0afcc31d34ead1da9a30a26ac7eef0bac2ac4a1d",
-      "shortSha": "0afcc31",
-      "message": "Test scraper pushes and configure a Heroku back",
-      "repository": "dramalar/scraper-bot",
-      "url": "https://github.com/dramalar/scraper-bot/commit/0afcc31d34ead1da9a30a26ac7eef0bac2ac4a1d",
-      "date": "2026-12-15T23:11:31Z"
     }
   ]
 }
