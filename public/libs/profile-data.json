@@ -6,13 +6,26 @@
   "following": 180,
   "totalRepos": 80,
   "publicRepos": 34,
-  "totalStars": 281,
+  "totalStars": 282,
   "organizationCount": 11,
-  "commitCount": 1764,
-  "publicCommitCount": 390,
+  "commitCount": 1765,
+  "publicCommitCount": 391,
   "privateCommitCount": 1374,
-  "refreshedAt": "2026-12-20T20:07:45.870Z",
+  "refreshedAt": "2026-12-20T23:37:30.234Z",
   "repositories": [
+    {
+      "name": "bot",
+      "fullName": "velity-app/bot",
+      "language": "",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "private": true,
+      "updatedAt": "2026-12-20T22:53:09Z",
+      "pushedAt": "2026-12-19T15:17:54Z",
+      "url": "https://github.com/velity-app/bot"
+    },
     {
       "name": "velity-bot-node",
       "fullName": "velity-app/velity-bot-node",
@@ -25,19 +38,6 @@
       "updatedAt": "2026-12-20T20:03:32Z",
       "pushedAt": "2026-12-19T17:48:35Z",
       "url": "https://github.com/velity-app/velity-bot-node"
-    },
-    {
-      "name": "bot",
-      "fullName": "velity-app/bot",
-      "language": "",
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "private": true,
-      "updatedAt": "2026-12-19T15:17:54Z",
-      "pushedAt": "2026-12-19T15:17:54Z",
-      "url": "https://github.com/velity-app/bot"
     },
     {
       "name": "kilic.db",
@@ -85,8 +85,8 @@
       "name": "velity-app",
       "avatarUrl": "https://avatars.githubusercontent.com/u/326901432?v=4",
       "url": "https://api.github.com/orgs/velity-app",
-      "lastUpdatedAt": "2026-12-20T20:03:32Z",
-      "latestRepository": "velity-bot-node"
+      "lastUpdatedAt": "2026-12-20T22:53:09Z",
+      "latestRepository": "bot"
     },
     {
       "login": "dramalar",
