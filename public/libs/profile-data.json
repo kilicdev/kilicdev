@@ -2,17 +2,30 @@
   "username": "kilicdev",
   "name": "Kılıç Sarsılmaz",
   "bio": "Software Architect & Senior Full Stack Engineer",
-  "followers": 980,
+  "followers": 979,
   "following": 180,
   "totalRepos": 80,
   "publicRepos": 34,
-  "totalStars": 282,
+  "totalStars": 283,
   "organizationCount": 11,
-  "commitCount": 1765,
-  "publicCommitCount": 391,
+  "commitCount": 1766,
+  "publicCommitCount": 392,
   "privateCommitCount": 1374,
-  "refreshedAt": "2026-12-20T23:37:30.234Z",
+  "refreshedAt": "2026-12-21T05:46:25.770Z",
   "repositories": [
+    {
+      "name": "actions_flash",
+      "fullName": "kilicdev/actions_flash",
+      "language": "C",
+      "stars": 6,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "private": false,
+      "updatedAt": "2026-12-21T01:48:03Z",
+      "pushedAt": "2026-10-18T09:48:13Z",
+      "url": "https://github.com/kilicdev/actions_flash"
+    },
     {
       "name": "bot",
       "fullName": "velity-app/bot",
@@ -64,19 +77,6 @@
       "updatedAt": "2026-12-17T03:24:50Z",
       "pushedAt": "2026-12-12T18:40:18Z",
       "url": "https://github.com/velity-app/game-client"
-    },
-    {
-      "name": "game-backend",
-      "fullName": "velity-app/game-backend",
-      "language": "Rust",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "private": true,
-      "updatedAt": "2026-12-17T03:24:45Z",
-      "pushedAt": "2026-12-12T18:43:19Z",
-      "url": "https://github.com/velity-app/game-backend"
     }
   ],
   "organizations": [
