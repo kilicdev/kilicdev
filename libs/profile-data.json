@@ -8,10 +8,10 @@
   "publicRepos": 29,
   "totalStars": 269,
   "organizationCount": 11,
-  "commitCount": 1833,
-  "publicCommitCount": 393,
+  "commitCount": 1834,
+  "publicCommitCount": 394,
   "privateCommitCount": 1440,
-  "refreshedAt": "2026-12-26T20:10:07.129Z",
+  "refreshedAt": "2026-12-26T23:42:28.334Z",
   "repositories": [
     {
       "name": "bot",
@@ -123,44 +123,44 @@
   ],
   "commits": [
     {
+      "sha": "94ae39204646ea939737e33aaf8f8952be0a25b6",
+      "shortSha": "94ae392",
+      "message": "Preserve partially scrolled episode rows throug",
+      "repository": "dramalar/web",
+      "url": "https://github.com/dramalar/web/commit/94ae39204646ea939737e33aaf8f8952be0a25b6",
+      "date": "2026-12-26T22:14:50Z"
+    },
+    {
+      "sha": "827bbf4078d1ea99b48efbcc057ed164c3eca42c",
+      "shortSha": "827bbf4",
+      "message": "Verify public canonical pages before IndexNow n",
+      "repository": "dramalar/scraper-bot",
+      "url": "https://github.com/dramalar/scraper-bot/commit/827bbf4078d1ea99b48efbcc057ed164c3eca42c",
+      "date": "2026-12-27T01:11:15.000+03:00"
+    },
+    {
+      "sha": "fb70072f76388b1dafb489afc561af9d001b9ecc",
+      "shortSha": "fb70072",
+      "message": "Improve multi-site SEO and add touch-driven epi",
+      "repository": "dramalar/web",
+      "url": "https://github.com/dramalar/web/commit/fb70072f76388b1dafb489afc561af9d001b9ecc",
+      "date": "2026-12-26T22:11:06Z"
+    },
+    {
+      "sha": "28b1389fad8447203fc9cb1cd0f49d689c060251",
+      "shortSha": "28b1389",
+      "message": "Align catalog discovery, public episode eligibi",
+      "repository": "dramalar/backend",
+      "url": "https://github.com/dramalar/backend/commit/28b1389fad8447203fc9cb1cd0f49d689c060251",
+      "date": "2026-12-27T01:08:21.000+03:00"
+    },
+    {
       "sha": "f56b161efc8dfa07841f5a814d4521fe2e98256e",
       "shortSha": "f56b161",
       "message": "Match production API IPv4 binding on hosts with",
       "repository": "velity-app/bot",
       "url": "https://github.com/velity-app/bot/commit/f56b161efc8dfa07841f5a814d4521fe2e98256e",
       "date": "2026-12-26T19:33:59Z"
-    },
-    {
-      "sha": "5b03581f24881c0861a0433e33efe5fb6ed378d4",
-      "shortSha": "5b03581",
-      "message": "Serve bot HTTP directly behind Cloudflare with",
-      "repository": "velity-app/bot",
-      "url": "https://github.com/velity-app/bot/commit/5b03581f24881c0861a0433e33efe5fb6ed378d4",
-      "date": "2026-12-26T19:32:01Z"
-    },
-    {
-      "sha": "d289e1edc8f20d1bcd113bc3249d55bc2390e054",
-      "shortSha": "d289e1e",
-      "message": "Pace MiniDiziIzle playback across batches and r",
-      "repository": "dramalar/scraper-bot",
-      "url": "https://github.com/dramalar/scraper-bot/commit/d289e1edc8f20d1bcd113bc3249d55bc2390e054",
-      "date": "2026-12-26T20:30:52.000+03:00"
-    },
-    {
-      "sha": "dad4aed7436470a29afb159f5b2e606ddca5412f",
-      "shortSha": "dad4aed",
-      "message": "Bound catalog memory, coordinate provider backo",
-      "repository": "dramalar/scraper-bot",
-      "url": "https://github.com/dramalar/scraper-bot/commit/dad4aed7436470a29afb159f5b2e606ddca5412f",
-      "date": "2026-12-26T19:37:44.000+03:00"
-    },
-    {
-      "sha": "5f7845ebeaaee28def67c45ff99558ae205480fd",
-      "shortSha": "5f7845e",
-      "message": "provider middle fixes",
-      "repository": "dramalar/scraper-bot",
-      "url": "https://github.com/dramalar/scraper-bot/commit/5f7845ebeaaee28def67c45ff99558ae205480fd",
-      "date": "2026-12-26T19:19:06.000+03:00"
     }
   ]
 }
