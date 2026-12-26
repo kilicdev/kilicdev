@@ -2,17 +2,43 @@
   "username": "kilicdev",
   "name": "Kılıç Sarsılmaz",
   "bio": "Software Architect & Senior Full Stack Engineer",
-  "followers": 980,
+  "followers": 981,
   "following": 180,
   "totalRepos": 80,
   "publicRepos": 29,
   "totalStars": 269,
   "organizationCount": 11,
-  "commitCount": 1792,
-  "publicCommitCount": 396,
-  "privateCommitCount": 1396,
-  "refreshedAt": "2026-12-26T05:59:25.276Z",
+  "commitCount": 1826,
+  "publicCommitCount": 392,
+  "privateCommitCount": 1434,
+  "refreshedAt": "2026-12-26T14:56:08.700Z",
   "repositories": [
+    {
+      "name": "bot",
+      "fullName": "velity-app/bot",
+      "language": "Rust",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "private": true,
+      "updatedAt": "2026-12-26T11:45:11Z",
+      "pushedAt": "2026-12-26T11:45:59Z",
+      "url": "https://github.com/velity-app/bot"
+    },
+    {
+      "name": "velity-bot-node",
+      "fullName": "velity-app/velity-bot-node",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "private": false,
+      "updatedAt": "2026-12-26T07:35:28Z",
+      "pushedAt": "2026-12-19T17:48:35Z",
+      "url": "https://github.com/velity-app/velity-bot-node"
+    },
     {
       "name": "joinforjoin",
       "fullName": "kilicdev/joinforjoin",
@@ -51,35 +77,17 @@
       "updatedAt": "2026-12-23T00:32:56Z",
       "pushedAt": "2026-08-23T09:00:58Z",
       "url": "https://github.com/kilicdev/minecraft-bet"
-    },
-    {
-      "name": "adsfrimo",
-      "fullName": "kilicdev/adsfrimo",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "private": true,
-      "updatedAt": "2026-12-23T00:32:41Z",
-      "pushedAt": "2026-08-29T13:14:56Z",
-      "url": "https://github.com/kilicdev/adsfrimo"
-    },
-    {
-      "name": "hackmety-windows",
-      "fullName": "kilicdev/hackmety-windows",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "private": true,
-      "updatedAt": "2026-12-23T00:24:05Z",
-      "pushedAt": "2026-04-16T23:19:48Z",
-      "url": "https://github.com/kilicdev/hackmety-windows"
     }
   ],
   "organizations": [
+    {
+      "login": "velity-app",
+      "name": "velity-app",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/326901432?v=4",
+      "url": "https://api.github.com/orgs/velity-app",
+      "lastUpdatedAt": "2026-12-26T11:45:11Z",
+      "latestRepository": "bot"
+    },
     {
       "login": "hackmety",
       "name": "hackmety",
@@ -87,14 +95,6 @@
       "url": "https://api.github.com/orgs/hackmety",
       "lastUpdatedAt": "2026-12-23T00:24:01Z",
       "latestRepository": "windows"
-    },
-    {
-      "login": "velity-app",
-      "name": "velity-app",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/326901432?v=4",
-      "url": "https://api.github.com/orgs/velity-app",
-      "lastUpdatedAt": "2026-12-20T22:53:09Z",
-      "latestRepository": "bot"
     },
     {
       "login": "dramalar",
@@ -123,44 +123,44 @@
   ],
   "commits": [
     {
+      "sha": "59704be583ecc04a49d682abe007161f14aaef1e",
+      "shortSha": "59704be",
+      "message": "feat(worker): discover requested titles and res",
+      "repository": "dramalar/scraper-bot",
+      "url": "https://github.com/dramalar/scraper-bot/commit/59704be583ecc04a49d682abe007161f14aaef1e",
+      "date": "2026-12-26T15:05:55.000+03:00"
+    },
+    {
+      "sha": "4f25a8022540e70cf019e50a03a139b7dcbe0c93",
+      "shortSha": "4f25a80",
+      "message": "feat(watch): unify episode notices, request res",
+      "repository": "dramalar/web",
+      "url": "https://github.com/dramalar/web/commit/4f25a8022540e70cf019e50a03a139b7dcbe0c93",
+      "date": "2026-12-26T12:05:11Z"
+    },
+    {
+      "sha": "ea92a0d99ffef8521f416c39d7b7a2afa5d4b584",
+      "shortSha": "ea92a0d",
+      "message": "feat: queue cold series for staged cleanup and",
+      "repository": "dramalar/backend",
+      "url": "https://github.com/dramalar/backend/commit/ea92a0d99ffef8521f416c39d7b7a2afa5d4b584",
+      "date": "2026-12-26T15:05:08.000+03:00"
+    },
+    {
+      "sha": "a8271f9ca2ecd43a2ad518283b2efeba997992b5",
+      "shortSha": "a8271f9",
+      "message": "Ship Velity Bot gateway with isolated Cloudflar",
+      "repository": "velity-app/bot",
+      "url": "https://github.com/velity-app/bot/commit/a8271f9ca2ecd43a2ad518283b2efeba997992b5",
+      "date": "2026-12-26T11:45:05Z"
+    },
+    {
       "sha": "f5e351624047ff3a86bfd1f16ab0ec043439dab7",
       "shortSha": "f5e3516",
       "message": "feat!: publish velity with typed event listener",
       "repository": "velity-app/velity-bot-node",
       "url": "https://github.com/velity-app/velity-bot-node/commit/f5e351624047ff3a86bfd1f16ab0ec043439dab7",
       "date": "2026-12-19T17:46:15Z"
-    },
-    {
-      "sha": "0e6ce699c195d66cd221431392ebc6df9cb06493",
-      "shortSha": "0e6ce69",
-      "message": "ci: tolerate delayed npm publication and declar",
-      "repository": "velity-app/velity-bot-node",
-      "url": "https://github.com/velity-app/velity-bot-node/commit/0e6ce699c195d66cd221431392ebc6df9cb06493",
-      "date": "2026-12-19T17:31:54Z"
-    },
-    {
-      "sha": "9ab22f745d54532d7a122ce003dae9f7ca3a5064",
-      "shortSha": "9ab22f7",
-      "message": "feat: release the Velity Bot SDK for Node.js",
-      "repository": "velity-app/velity-bot-node",
-      "url": "https://github.com/velity-app/velity-bot-node/commit/9ab22f745d54532d7a122ce003dae9f7ca3a5064",
-      "date": "2026-12-19T17:24:21Z"
-    },
-    {
-      "sha": "2645202e99fcb51182ef7fa88f8132ba4e4d874c",
-      "shortSha": "2645202",
-      "message": "Retry deferred series and providers after bound",
-      "repository": "dramalar/scraper-bot",
-      "url": "https://github.com/dramalar/scraper-bot/commit/2645202e99fcb51182ef7fa88f8132ba4e4d874c",
-      "date": "2026-12-17T02:15:12.000+03:00"
-    },
-    {
-      "sha": "16bdfbeb7036b740a816b70234042ab8aa78b57b",
-      "shortSha": "16bdfbe",
-      "message": "Bound catalog memory on the Eco worker",
-      "repository": "dramalar/scraper-bot",
-      "url": "https://github.com/dramalar/scraper-bot/commit/16bdfbeb7036b740a816b70234042ab8aa78b57b",
-      "date": "2026-12-16T03:17:02.000+03:00"
     }
   ]
 }
