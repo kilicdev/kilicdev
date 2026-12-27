@@ -8,11 +8,24 @@
   "publicRepos": 29,
   "totalStars": 269,
   "organizationCount": 11,
-  "commitCount": 1839,
-  "publicCommitCount": 395,
+  "commitCount": 1840,
+  "publicCommitCount": 396,
   "privateCommitCount": 1444,
-  "refreshedAt": "2026-12-27T05:51:34.117Z",
+  "refreshedAt": "2026-12-27T15:24:01.237Z",
   "repositories": [
+    {
+      "name": "ai",
+      "fullName": "velity-app/ai",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "private": true,
+      "updatedAt": "2026-12-27T12:08:44Z",
+      "pushedAt": "2026-11-25T14:55:02Z",
+      "url": "https://github.com/velity-app/ai"
+    },
     {
       "name": "bot",
       "fullName": "velity-app/bot",
@@ -64,19 +77,6 @@
       "updatedAt": "2026-12-23T00:33:10Z",
       "pushedAt": "2026-06-20T10:52:11Z",
       "url": "https://github.com/kilicdev/tiktok-auto-post"
-    },
-    {
-      "name": "minecraft-bet",
-      "fullName": "kilicdev/minecraft-bet",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "private": true,
-      "updatedAt": "2026-12-23T00:32:56Z",
-      "pushedAt": "2026-08-23T09:00:58Z",
-      "url": "https://github.com/kilicdev/minecraft-bet"
     }
   ],
   "organizations": [
@@ -85,8 +85,8 @@
       "name": "velity-app",
       "avatarUrl": "https://avatars.githubusercontent.com/u/326901432?v=4",
       "url": "https://api.github.com/orgs/velity-app",
-      "lastUpdatedAt": "2026-12-26T11:45:11Z",
-      "latestRepository": "bot"
+      "lastUpdatedAt": "2026-12-27T12:08:44Z",
+      "latestRepository": "ai"
     },
     {
       "login": "hackmety",
