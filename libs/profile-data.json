@@ -4,15 +4,28 @@
   "bio": "Software Architect & Senior Full Stack Engineer",
   "followers": 981,
   "following": 180,
-  "totalRepos": 80,
+  "totalRepos": 81,
   "publicRepos": 29,
   "totalStars": 269,
   "organizationCount": 11,
-  "commitCount": 1840,
-  "publicCommitCount": 396,
-  "privateCommitCount": 1444,
-  "refreshedAt": "2026-12-27T15:24:01.237Z",
+  "commitCount": 1857,
+  "publicCommitCount": 397,
+  "privateCommitCount": 1460,
+  "refreshedAt": "2026-12-27T20:42:27.816Z",
   "repositories": [
+    {
+      "name": "game-worker",
+      "fullName": "velity-app/game-worker",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "private": true,
+      "updatedAt": "2026-12-27T18:14:13Z",
+      "pushedAt": "2026-12-27T17:27:03Z",
+      "url": "https://github.com/velity-app/game-worker"
+    },
     {
       "name": "ai",
       "fullName": "velity-app/ai",
@@ -64,19 +77,6 @@
       "updatedAt": "2026-12-23T00:33:36Z",
       "pushedAt": "2026-04-16T20:25:50Z",
       "url": "https://github.com/kilicdev/joinforjoin"
-    },
-    {
-      "name": "tiktok-auto-post",
-      "fullName": "kilicdev/tiktok-auto-post",
-      "language": "JavaScript",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "private": true,
-      "updatedAt": "2026-12-23T00:33:10Z",
-      "pushedAt": "2026-06-20T10:52:11Z",
-      "url": "https://github.com/kilicdev/tiktok-auto-post"
     }
   ],
   "organizations": [
@@ -85,8 +85,8 @@
       "name": "velity-app",
       "avatarUrl": "https://avatars.githubusercontent.com/u/326901432?v=4",
       "url": "https://api.github.com/orgs/velity-app",
-      "lastUpdatedAt": "2026-12-27T12:08:44Z",
-      "latestRepository": "ai"
+      "lastUpdatedAt": "2026-12-27T18:14:13Z",
+      "latestRepository": "game-worker"
     },
     {
       "login": "hackmety",
@@ -123,44 +123,44 @@
   ],
   "commits": [
     {
-      "sha": "94ae39204646ea939737e33aaf8f8952be0a25b6",
-      "shortSha": "94ae392",
-      "message": "Preserve partially scrolled episode rows throug",
-      "repository": "dramalar/web",
-      "url": "https://github.com/dramalar/web/commit/94ae39204646ea939737e33aaf8f8952be0a25b6",
-      "date": "2026-12-26T22:14:50Z"
+      "sha": "d7e854e95c4b3218c4255117a3315b24e7128d19",
+      "shortSha": "d7e854e",
+      "message": "Launch desktop and mobile exclusively via Velit",
+      "repository": "velity-app/game-client",
+      "url": "https://github.com/velity-app/game-client/commit/d7e854e95c4b3218c4255117a3315b24e7128d19",
+      "date": "2026-12-27T19:37:41Z"
     },
     {
-      "sha": "827bbf4078d1ea99b48efbcc057ed164c3eca42c",
-      "shortSha": "827bbf4",
-      "message": "Verify public canonical pages before IndexNow n",
-      "repository": "dramalar/scraper-bot",
-      "url": "https://github.com/dramalar/scraper-bot/commit/827bbf4078d1ea99b48efbcc057ed164c3eca42c",
-      "date": "2026-12-27T01:11:15.000+03:00"
+      "sha": "beee7b7045794f258ba9d8dd281de5b8780db392",
+      "shortSha": "beee7b7",
+      "message": "Require signed Velity launch JWTs for every new",
+      "repository": "velity-app/game-backend",
+      "url": "https://github.com/velity-app/game-backend/commit/beee7b7045794f258ba9d8dd281de5b8780db392",
+      "date": "2026-12-27T19:33:05Z"
     },
     {
-      "sha": "fb70072f76388b1dafb489afc561af9d001b9ecc",
-      "shortSha": "fb70072",
-      "message": "Improve multi-site SEO and add touch-driven epi",
-      "repository": "dramalar/web",
-      "url": "https://github.com/dramalar/web/commit/fb70072f76388b1dafb489afc561af9d001b9ecc",
-      "date": "2026-12-26T22:11:06Z"
+      "sha": "98746e123891712b8a025166eedd957a5327ef61",
+      "shortSha": "98746e1",
+      "message": "Restore JWT-only launch contracts and drop cred",
+      "repository": "velity-app/game-contracts",
+      "url": "https://github.com/velity-app/game-contracts/commit/98746e123891712b8a025166eedd957a5327ef61",
+      "date": "2026-12-27T19:31:28Z"
     },
     {
-      "sha": "28b1389fad8447203fc9cb1cd0f49d689c060251",
-      "shortSha": "28b1389",
-      "message": "Align catalog discovery, public episode eligibi",
-      "repository": "dramalar/backend",
-      "url": "https://github.com/dramalar/backend/commit/28b1389fad8447203fc9cb1cd0f49d689c060251",
-      "date": "2026-12-27T01:08:21.000+03:00"
+      "sha": "1a0ca4cb7219e949972d785885492229395a59e7",
+      "shortSha": "1a0ca4c",
+      "message": "Open Velity account login on desktop and mobile",
+      "repository": "velity-app/game-client",
+      "url": "https://github.com/velity-app/game-client/commit/1a0ca4cb7219e949972d785885492229395a59e7",
+      "date": "2026-12-27T19:06:51Z"
     },
     {
-      "sha": "f56b161efc8dfa07841f5a814d4521fe2e98256e",
-      "shortSha": "f56b161",
-      "message": "Match production API IPv4 binding on hosts with",
-      "repository": "velity-app/bot",
-      "url": "https://github.com/velity-app/bot/commit/f56b161efc8dfa07841f5a814d4521fe2e98256e",
-      "date": "2026-12-26T19:33:59Z"
+      "sha": "d30a249c325d03e8184931e0d734c2a708e3aa61",
+      "shortSha": "d30a249",
+      "message": "Sign players in through Velity account and emai",
+      "repository": "velity-app/game-backend",
+      "url": "https://github.com/velity-app/game-backend/commit/d30a249c325d03e8184931e0d734c2a708e3aa61",
+      "date": "2026-12-27T19:03:51Z"
     }
   ]
 }
