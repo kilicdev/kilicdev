@@ -6,23 +6,23 @@
   "following": 180,
   "totalRepos": 82,
   "publicRepos": 29,
-  "totalStars": 271,
+  "totalStars": 272,
   "organizationCount": 11,
-  "commitCount": 1865,
-  "publicCommitCount": 403,
+  "commitCount": 1871,
+  "publicCommitCount": 409,
   "privateCommitCount": 1462,
-  "refreshedAt": "2026-12-28T06:44:31.968Z",
+  "refreshedAt": "2026-12-28T19:07:51.507Z",
   "repositories": [
     {
       "name": "kilic.db",
       "fullName": "kilicdev/kilic.db",
       "language": "TypeScript",
-      "stars": 44,
+      "stars": 45,
       "forks": 0,
       "watchers": 0,
       "openIssues": 0,
       "private": false,
-      "updatedAt": "2026-12-27T22:49:27Z",
+      "updatedAt": "2026-12-28T10:26:53Z",
       "pushedAt": "2026-06-04T18:41:11Z",
       "url": "https://github.com/kilicdev/kilic.db"
     },
@@ -49,7 +49,7 @@
       "openIssues": 0,
       "private": false,
       "updatedAt": "2026-12-27T22:47:48Z",
-      "pushedAt": "2026-12-27T22:49:17Z",
+      "pushedAt": "2026-12-28T18:12:47Z",
       "url": "https://github.com/velity-app/blog"
     },
     {
@@ -123,44 +123,44 @@
   ],
   "commits": [
     {
-      "sha": "039a69e053efd9f4f0c4eb19407919fc8c6d19c6",
-      "shortSha": "039a69e",
-      "message": "Add a shared important flag to recent articles",
+      "sha": "b1bee29b77795df86478ea5485f860bfd76780d1",
+      "shortSha": "b1bee29",
+      "message": "Reserve the mobile series outline before stream",
       "repository": "velity-app/blog",
-      "url": "https://github.com/velity-app/blog/commit/039a69e053efd9f4f0c4eb19407919fc8c6d19c6",
-      "date": "2026-12-27T22:49:15Z"
+      "url": "https://github.com/velity-app/blog/commit/b1bee29b77795df86478ea5485f860bfd76780d1",
+      "date": "2026-12-28T18:12:44Z"
     },
     {
-      "sha": "237a3d55052fe3a356e07309d887511303321551",
-      "shortSha": "237a3d5",
-      "message": "Publish bilingual articles with localized URLs,",
+      "sha": "342030b9fcfaef3ca62f3aa755d5b5360b1107bb",
+      "shortSha": "342030b",
+      "message": "Restore Velity's amber background and introduce",
       "repository": "velity-app/blog",
-      "url": "https://github.com/velity-app/blog/commit/237a3d55052fe3a356e07309d887511303321551",
-      "date": "2026-12-27T22:35:20Z"
+      "url": "https://github.com/velity-app/blog/commit/342030b9fcfaef3ca62f3aa755d5b5360b1107bb",
+      "date": "2026-12-28T18:08:41Z"
     },
     {
-      "sha": "38ff54732ec325cf67f473aba7a5adc7128a6137",
-      "shortSha": "38ff547",
-      "message": "Rename the project to Velity Blog and update Pa",
+      "sha": "d1a74de375b139a1951b3aa6a398b99508672658",
+      "shortSha": "d1a74de",
+      "message": "Share English URLs across languages and refresh",
       "repository": "velity-app/blog",
-      "url": "https://github.com/velity-app/blog/commit/38ff54732ec325cf67f473aba7a5adc7128a6137",
-      "date": "2026-12-27T22:04:59Z"
+      "url": "https://github.com/velity-app/blog/commit/d1a74de375b139a1951b3aa6a398b99508672658",
+      "date": "2026-12-28T17:59:14Z"
     },
     {
-      "sha": "0e3ef26d2614018c1e02b6d671d436a614faa59b",
-      "shortSha": "0e3ef26",
-      "message": "Build Velity’s Turkish guide from Markdown and",
+      "sha": "53a9a57243ca76033b61945487bb1cec0d87e4cf",
+      "shortSha": "53a9a57",
+      "message": "Keep blog navigation stable and replace the lan",
       "repository": "velity-app/blog",
-      "url": "https://github.com/velity-app/blog/commit/0e3ef26d2614018c1e02b6d671d436a614faa59b",
-      "date": "2026-12-27T21:56:21Z"
+      "url": "https://github.com/velity-app/blog/commit/53a9a57243ca76033b61945487bb1cec0d87e4cf",
+      "date": "2026-12-28T17:41:36Z"
     },
     {
-      "sha": "0934fd388d3bc3fc95f8c46e6bd16257cb67556f",
-      "shortSha": "0934fd3",
-      "message": "feat!: build interactive bots with typed comman",
-      "repository": "velity-app/velity-bot-node",
-      "url": "https://github.com/velity-app/velity-bot-node/commit/0934fd388d3bc3fc95f8c46e6bd16257cb67556f",
-      "date": "2026-12-27T21:48:15Z"
+      "sha": "3376a5dba1dbfd3336a7add455262e0a64a2b927",
+      "shortSha": "3376a5d",
+      "message": "Use Velity’s dark palette and smooth navigation",
+      "repository": "velity-app/blog",
+      "url": "https://github.com/velity-app/blog/commit/3376a5dba1dbfd3336a7add455262e0a64a2b927",
+      "date": "2026-12-28T17:26:16Z"
     }
   ]
 }
