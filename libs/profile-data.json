@@ -2,17 +2,30 @@
   "username": "kilicdev",
   "name": "Kılıç Sarsılmaz",
   "bio": "Software Architect & Senior Full Stack Engineer",
-  "followers": 980,
+  "followers": 979,
   "following": 180,
-  "totalRepos": 82,
+  "totalRepos": 81,
   "publicRepos": 29,
   "totalStars": 273,
   "organizationCount": 11,
-  "commitCount": 1886,
-  "publicCommitCount": 416,
-  "privateCommitCount": 1470,
-  "refreshedAt": "2026-12-29T12:38:57.641Z",
+  "commitCount": 1892,
+  "publicCommitCount": 421,
+  "privateCommitCount": 1471,
+  "refreshedAt": "2026-12-29T22:14:55.379Z",
   "repositories": [
+    {
+      "name": "velity-bot-node",
+      "fullName": "velity-app/velity-bot-node",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "private": false,
+      "updatedAt": "2026-12-29T13:54:01Z",
+      "pushedAt": "2026-12-27T21:50:27Z",
+      "url": "https://github.com/velity-app/velity-bot-node"
+    },
     {
       "name": "kilic.db",
       "fullName": "kilicdev/kilic.db",
@@ -36,34 +49,8 @@
       "openIssues": 0,
       "private": false,
       "updatedAt": "2026-12-28T23:35:17Z",
-      "pushedAt": "2026-12-28T23:58:45Z",
+      "pushedAt": "2026-12-29T19:05:14Z",
       "url": "https://github.com/velity-app/blog"
-    },
-    {
-      "name": "velity-bot-node",
-      "fullName": "velity-app/velity-bot-node",
-      "language": "TypeScript",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "private": false,
-      "updatedAt": "2026-12-27T22:48:21Z",
-      "pushedAt": "2026-12-27T21:50:27Z",
-      "url": "https://github.com/velity-app/velity-bot-node"
-    },
-    {
-      "name": "game-worker",
-      "fullName": "velity-app/game-worker",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "private": true,
-      "updatedAt": "2026-12-27T18:14:13Z",
-      "pushedAt": "2026-12-27T17:27:03Z",
-      "url": "https://github.com/velity-app/game-worker"
     },
     {
       "name": "ai",
@@ -77,6 +64,19 @@
       "updatedAt": "2026-12-27T12:08:44Z",
       "pushedAt": "2026-11-25T14:55:02Z",
       "url": "https://github.com/velity-app/ai"
+    },
+    {
+      "name": "bot",
+      "fullName": "velity-app/bot",
+      "language": "Rust",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "private": true,
+      "updatedAt": "2026-12-26T11:45:11Z",
+      "pushedAt": "2026-12-26T19:34:39Z",
+      "url": "https://github.com/velity-app/bot"
     }
   ],
   "organizations": [
@@ -85,8 +85,8 @@
       "name": "velity-app",
       "avatarUrl": "https://avatars.githubusercontent.com/u/326901432?v=4",
       "url": "https://api.github.com/orgs/velity-app",
-      "lastUpdatedAt": "2026-12-28T23:35:17Z",
-      "latestRepository": "blog"
+      "lastUpdatedAt": "2026-12-29T13:54:01Z",
+      "latestRepository": "velity-bot-node"
     },
     {
       "login": "hackmety",
@@ -123,44 +123,44 @@
   ],
   "commits": [
     {
-      "sha": "59593d7dce9eb720c73ed957936292e95b9231fe",
-      "shortSha": "59593d7",
-      "message": "Evict packaged files only after checkpoint and",
-      "repository": "dramalar/scraper-bot",
-      "url": "https://github.com/dramalar/scraper-bot/commit/59593d7dce9eb720c73ed957936292e95b9231fe",
-      "date": "2026-12-29T03:28:51.000+03:00"
+      "sha": "4cd2a86a20f200bc51c3eec120b207d162b3c2e3",
+      "shortSha": "4cd2a86",
+      "message": "Update package.json",
+      "repository": "smsmint/backend",
+      "url": "https://github.com/smsmint/backend/commit/4cd2a86a20f200bc51c3eec120b207d162b3c2e3",
+      "date": "2026-12-29T20:59:49Z"
     },
     {
-      "sha": "1bbf97b71e320d6aa2861cc1c879fa626fda478a",
-      "shortSha": "1bbf97b",
-      "message": "Serialize background uploads across providers a",
-      "repository": "dramalar/scraper-bot",
-      "url": "https://github.com/dramalar/scraper-bot/commit/1bbf97b71e320d6aa2861cc1c879fa626fda478a",
-      "date": "2026-12-29T03:27:38.000+03:00"
+      "sha": "0ff8439064981034003648c7bf70f56b5826b276",
+      "shortSha": "0ff8439",
+      "message": "Update package.json",
+      "repository": "smsmint/web",
+      "url": "https://github.com/smsmint/web/commit/0ff8439064981034003648c7bf70f56b5826b276",
+      "date": "2026-12-29T20:59:25Z"
     },
     {
-      "sha": "d7fc3279d2d3c220b7815c774665a455ba8de838",
-      "shortSha": "d7fc327",
-      "message": "Preserve VibeShort catalog compatibility, stop",
-      "repository": "dramalar/scraper-bot",
-      "url": "https://github.com/dramalar/scraper-bot/commit/d7fc3279d2d3c220b7815c774665a455ba8de838",
-      "date": "2026-12-29T03:25:27.000+03:00"
+      "sha": "f3bb7e56816a601cd6271b42301d893cfd37ea49",
+      "shortSha": "f3bb7e5",
+      "message": "Warm localized pages in the browser cache witho",
+      "repository": "velity-app/blog",
+      "url": "https://github.com/velity-app/blog/commit/f3bb7e56816a601cd6271b42301d893cfd37ea49",
+      "date": "2026-12-29T19:05:06Z"
     },
     {
-      "sha": "5b7ded58e5ba1294a3c7b2fea5bfdfde83c8f188",
-      "shortSha": "5b7ded5",
-      "message": "Isolate provider state, overlap bounded uploads",
-      "repository": "dramalar/scraper-bot",
-      "url": "https://github.com/dramalar/scraper-bot/commit/5b7ded58e5ba1294a3c7b2fea5bfdfde83c8f188",
-      "date": "2026-12-29T03:19:36.000+03:00"
+      "sha": "bccab5411f804bc7b588f8bbe637489d6a0c3f71",
+      "shortSha": "bccab54",
+      "message": "Publish distinct English and Turkish URLs and n",
+      "repository": "velity-app/blog",
+      "url": "https://github.com/velity-app/blog/commit/bccab5411f804bc7b588f8bbe637489d6a0c3f71",
+      "date": "2026-12-29T18:34:37Z"
     },
     {
-      "sha": "c525619b7896b63e547c54da047e803521bcf07e",
-      "shortSha": "c525619",
-      "message": "Fence concurrent imports, preserve restore orig",
-      "repository": "dramalar/backend",
-      "url": "https://github.com/dramalar/backend/commit/c525619b7896b63e547c54da047e803521bcf07e",
-      "date": "2026-12-29T03:10:25.000+03:00"
+      "sha": "eeb5023b6f8f33a6b477f9dd3ee785236cc6d207",
+      "shortSha": "eeb5023",
+      "message": "Expand all 205 English and Turkish guides with",
+      "repository": "velity-app/blog",
+      "url": "https://github.com/velity-app/blog/commit/eeb5023b6f8f33a6b477f9dd3ee785236cc6d207",
+      "date": "2026-12-29T15:20:15Z"
     }
   ]
 }
