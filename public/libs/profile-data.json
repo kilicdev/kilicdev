@@ -8,10 +8,10 @@
   "publicRepos": 29,
   "totalStars": 273,
   "organizationCount": 11,
-  "commitCount": 1896,
-  "publicCommitCount": 425,
-  "privateCommitCount": 1471,
-  "refreshedAt": "2026-12-31T06:31:14.427Z",
+  "commitCount": 1900,
+  "publicCommitCount": 426,
+  "privateCommitCount": 1474,
+  "refreshedAt": "2026-12-31T16:28:05.865Z",
   "repositories": [
     {
       "name": "velity-bot-node",
@@ -123,6 +123,30 @@
   ],
   "commits": [
     {
+      "sha": "a67b79f7bcc71a5b7f76dc76cf9e7fc64b22be12",
+      "shortSha": "a67b79f",
+      "message": "Keep server imports intact for Next.js standalo",
+      "repository": "inelity/web",
+      "url": "https://github.com/inelity/web/commit/a67b79f7bcc71a5b7f76dc76cf9e7fc64b22be12",
+      "date": "2026-12-31T15:31:02Z"
+    },
+    {
+      "sha": "2e36cc44fac091204916eec10f8a619a2b6012a8",
+      "shortSha": "2e36cc4",
+      "message": "Update package.json",
+      "repository": "inelity/web",
+      "url": "https://github.com/inelity/web/commit/2e36cc44fac091204916eec10f8a619a2b6012a8",
+      "date": "2026-12-31T15:23:55Z"
+    },
+    {
+      "sha": "e74d1711f0ae8646382a393802307ded6a03367d",
+      "shortSha": "e74d171",
+      "message": "Update package.json",
+      "repository": "inelity/backend",
+      "url": "https://github.com/inelity/backend/commit/e74d1711f0ae8646382a393802307ded6a03367d",
+      "date": "2026-12-31T15:23:51Z"
+    },
+    {
       "sha": "4cd2a86a20f200bc51c3eec120b207d162b3c2e3",
       "shortSha": "4cd2a86",
       "message": "Update package.json",
@@ -137,30 +161,6 @@
       "repository": "smsmint/web",
       "url": "https://github.com/smsmint/web/commit/0ff8439064981034003648c7bf70f56b5826b276",
       "date": "2026-12-29T20:59:25Z"
-    },
-    {
-      "sha": "f3bb7e56816a601cd6271b42301d893cfd37ea49",
-      "shortSha": "f3bb7e5",
-      "message": "Warm localized pages in the browser cache witho",
-      "repository": "velity-app/blog",
-      "url": "https://github.com/velity-app/blog/commit/f3bb7e56816a601cd6271b42301d893cfd37ea49",
-      "date": "2026-12-29T19:05:06Z"
-    },
-    {
-      "sha": "bccab5411f804bc7b588f8bbe637489d6a0c3f71",
-      "shortSha": "bccab54",
-      "message": "Publish distinct English and Turkish URLs and n",
-      "repository": "velity-app/blog",
-      "url": "https://github.com/velity-app/blog/commit/bccab5411f804bc7b588f8bbe637489d6a0c3f71",
-      "date": "2026-12-29T18:34:37Z"
-    },
-    {
-      "sha": "eeb5023b6f8f33a6b477f9dd3ee785236cc6d207",
-      "shortSha": "eeb5023",
-      "message": "Expand all 205 English and Turkish guides with",
-      "repository": "velity-app/blog",
-      "url": "https://github.com/velity-app/blog/commit/eeb5023b6f8f33a6b477f9dd3ee785236cc6d207",
-      "date": "2026-12-29T15:20:15Z"
     }
   ]
 }
