@@ -2,16 +2,16 @@
   "username": "kilicdev",
   "name": "Kılıç Sarsılmaz",
   "bio": "Software Architect & Senior Full Stack Engineer",
-  "followers": 977,
+  "followers": 975,
   "following": 180,
   "totalRepos": 81,
   "publicRepos": 29,
   "totalStars": 273,
   "organizationCount": 11,
-  "commitCount": 1902,
-  "publicCommitCount": 428,
-  "privateCommitCount": 1474,
-  "refreshedAt": "2027-01-01T12:53:22.912Z",
+  "commitCount": 1905,
+  "publicCommitCount": 429,
+  "privateCommitCount": 1476,
+  "refreshedAt": "2027-01-01T21:14:22.325Z",
   "repositories": [
     {
       "name": "velity-bot-node",
@@ -123,6 +123,22 @@
   ],
   "commits": [
     {
+      "sha": "cf2163b8cba1e3df646b4f5d2a1bffef82b74b20",
+      "shortSha": "cf2163b",
+      "message": "Ship world 0.0.10, rolling WebView sessions and",
+      "repository": "velity-app/game-backend",
+      "url": "https://github.com/velity-app/game-backend/commit/cf2163b8cba1e3df646b4f5d2a1bffef82b74b20",
+      "date": "2027-01-01T19:19:51Z"
+    },
+    {
+      "sha": "43f2fe27f084ce061c80e18c12a270432bcf1cb2",
+      "shortSha": "43f2fe2",
+      "message": "Align world boundaries and social furniture for",
+      "repository": "velity-app/game-contracts",
+      "url": "https://github.com/velity-app/game-contracts/commit/43f2fe27f084ce061c80e18c12a270432bcf1cb2",
+      "date": "2027-01-01T12:49:56Z"
+    },
+    {
       "sha": "a67b79f7bcc71a5b7f76dc76cf9e7fc64b22be12",
       "shortSha": "a67b79f",
       "message": "Keep server imports intact for Next.js standalo",
@@ -145,22 +161,6 @@
       "repository": "inelity/backend",
       "url": "https://github.com/inelity/backend/commit/e74d1711f0ae8646382a393802307ded6a03367d",
       "date": "2026-12-31T15:23:51Z"
-    },
-    {
-      "sha": "4cd2a86a20f200bc51c3eec120b207d162b3c2e3",
-      "shortSha": "4cd2a86",
-      "message": "Update package.json",
-      "repository": "smsmint/backend",
-      "url": "https://github.com/smsmint/backend/commit/4cd2a86a20f200bc51c3eec120b207d162b3c2e3",
-      "date": "2026-12-29T20:59:49Z"
-    },
-    {
-      "sha": "0ff8439064981034003648c7bf70f56b5826b276",
-      "shortSha": "0ff8439",
-      "message": "Update package.json",
-      "repository": "smsmint/web",
-      "url": "https://github.com/smsmint/web/commit/0ff8439064981034003648c7bf70f56b5826b276",
-      "date": "2026-12-29T20:59:25Z"
     }
   ]
 }
