@@ -8,10 +8,10 @@
   "publicRepos": 29,
   "totalStars": 273,
   "organizationCount": 11,
-  "commitCount": 1905,
-  "publicCommitCount": 429,
+  "commitCount": 1906,
+  "publicCommitCount": 430,
   "privateCommitCount": 1476,
-  "refreshedAt": "2027-01-01T21:14:22.325Z",
+  "refreshedAt": "2027-01-01T22:17:34.321Z",
   "repositories": [
     {
       "name": "velity-bot-node",
@@ -123,6 +123,14 @@
   ],
   "commits": [
     {
+      "sha": "4e9aee00546212a4d7b805cb4ca57eb904044828",
+      "shortSha": "4e9aee0",
+      "message": "Exclude Changed",
+      "repository": "kilicdev/kilicdev-private",
+      "url": "https://github.com/kilicdev/kilicdev-private/commit/4e9aee00546212a4d7b805cb4ca57eb904044828",
+      "date": "2027-01-02T00:13:27.000+03:00"
+    },
+    {
       "sha": "cf2163b8cba1e3df646b4f5d2a1bffef82b74b20",
       "shortSha": "cf2163b",
       "message": "Ship world 0.0.10, rolling WebView sessions and",
@@ -153,14 +161,6 @@
       "repository": "inelity/web",
       "url": "https://github.com/inelity/web/commit/2e36cc44fac091204916eec10f8a619a2b6012a8",
       "date": "2026-12-31T15:23:55Z"
-    },
-    {
-      "sha": "e74d1711f0ae8646382a393802307ded6a03367d",
-      "shortSha": "e74d171",
-      "message": "Update package.json",
-      "repository": "inelity/backend",
-      "url": "https://github.com/inelity/backend/commit/e74d1711f0ae8646382a393802307ded6a03367d",
-      "date": "2026-12-31T15:23:51Z"
     }
   ]
 }
