@@ -2,17 +2,30 @@
   "username": "kilicdev",
   "name": "Kılıç Sarsılmaz",
   "bio": "Software Architect & Senior Full Stack Engineer",
-  "followers": 974,
+  "followers": 973,
   "following": 180,
-  "totalRepos": 81,
+  "totalRepos": 82,
   "publicRepos": 29,
   "totalStars": 274,
   "organizationCount": 11,
-  "commitCount": 1908,
-  "publicCommitCount": 431,
-  "privateCommitCount": 1477,
-  "refreshedAt": "2027-01-02T06:30:38.852Z",
+  "commitCount": 1914,
+  "publicCommitCount": 434,
+  "privateCommitCount": 1480,
+  "refreshedAt": "2027-01-02T15:23:39.075Z",
   "repositories": [
+    {
+      "name": "status",
+      "fullName": "velity-app/status",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "private": false,
+      "updatedAt": "2027-01-02T15:09:52Z",
+      "pushedAt": "2027-01-02T15:09:49Z",
+      "url": "https://github.com/velity-app/status"
+    },
     {
       "name": "kilic.db",
       "fullName": "kilicdev/kilic.db",
@@ -49,7 +62,7 @@
       "openIssues": 0,
       "private": false,
       "updatedAt": "2026-12-28T23:35:17Z",
-      "pushedAt": "2026-12-29T19:05:14Z",
+      "pushedAt": "2027-01-02T15:09:41Z",
       "url": "https://github.com/velity-app/blog"
     },
     {
@@ -64,19 +77,6 @@
       "updatedAt": "2026-12-27T12:08:44Z",
       "pushedAt": "2026-11-25T14:55:02Z",
       "url": "https://github.com/velity-app/ai"
-    },
-    {
-      "name": "bot",
-      "fullName": "velity-app/bot",
-      "language": "Rust",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "openIssues": 0,
-      "private": true,
-      "updatedAt": "2026-12-26T11:45:11Z",
-      "pushedAt": "2026-12-26T19:34:39Z",
-      "url": "https://github.com/velity-app/bot"
     }
   ],
   "organizations": [
@@ -85,8 +85,8 @@
       "name": "velity-app",
       "avatarUrl": "https://avatars.githubusercontent.com/u/326901432?v=4",
       "url": "https://api.github.com/orgs/velity-app",
-      "lastUpdatedAt": "2026-12-29T13:54:01Z",
-      "latestRepository": "velity-bot-node"
+      "lastUpdatedAt": "2027-01-02T15:09:52Z",
+      "latestRepository": "status"
     },
     {
       "login": "hackmety",
@@ -123,44 +123,44 @@
   ],
   "commits": [
     {
-      "sha": "4e9aee00546212a4d7b805cb4ca57eb904044828",
-      "shortSha": "4e9aee0",
-      "message": "Exclude Changed",
-      "repository": "kilicdev/kilicdev-private",
-      "url": "https://github.com/kilicdev/kilicdev-private/commit/4e9aee00546212a4d7b805cb4ca57eb904044828",
-      "date": "2027-01-02T00:13:27.000+03:00"
+      "sha": "9779d749c7635c00156aa5c4361b192256634fff",
+      "shortSha": "9779d74",
+      "message": "Initial public status.velity.app static site an",
+      "repository": "velity-app/status",
+      "url": "https://github.com/velity-app/status/commit/9779d749c7635c00156aa5c4361b192256634fff",
+      "date": "2027-01-02T15:09:42Z"
     },
     {
-      "sha": "cf2163b8cba1e3df646b4f5d2a1bffef82b74b20",
-      "shortSha": "cf2163b",
-      "message": "Ship world 0.0.10, rolling WebView sessions and",
-      "repository": "velity-app/game-backend",
-      "url": "https://github.com/velity-app/game-backend/commit/cf2163b8cba1e3df646b4f5d2a1bffef82b74b20",
-      "date": "2027-01-01T19:19:51Z"
+      "sha": "6effe7df5460876fcf142d1d5a2e7ebb6b8bb051",
+      "shortSha": "6effe7d",
+      "message": "Serve blog statically at root and /tr/ without",
+      "repository": "velity-app/blog",
+      "url": "https://github.com/velity-app/blog/commit/6effe7df5460876fcf142d1d5a2e7ebb6b8bb051",
+      "date": "2027-01-02T15:09:39Z"
     },
     {
-      "sha": "43f2fe27f084ce061c80e18c12a270432bcf1cb2",
-      "shortSha": "43f2fe2",
-      "message": "Align world boundaries and social furniture for",
-      "repository": "velity-app/game-contracts",
-      "url": "https://github.com/velity-app/game-contracts/commit/43f2fe27f084ce061c80e18c12a270432bcf1cb2",
-      "date": "2027-01-01T12:49:56Z"
+      "sha": "a0997fd7df4899dd058a14b27d0a83ce48e53ec5",
+      "shortSha": "a0997fd",
+      "message": "Make footer copyright year dynamic without brea",
+      "repository": "velity-app/web",
+      "url": "https://github.com/velity-app/web/commit/a0997fd7df4899dd058a14b27d0a83ce48e53ec5",
+      "date": "2027-01-02T15:09:36Z"
     },
     {
-      "sha": "a67b79f7bcc71a5b7f76dc76cf9e7fc64b22be12",
-      "shortSha": "a67b79f",
-      "message": "Keep server imports intact for Next.js standalo",
-      "repository": "inelity/web",
-      "url": "https://github.com/inelity/web/commit/a67b79f7bcc71a5b7f76dc76cf9e7fc64b22be12",
-      "date": "2026-12-31T15:31:02Z"
+      "sha": "77672c428f0c207fe0858f8caab6c849f5216170",
+      "shortSha": "77672c4",
+      "message": "middle changes",
+      "repository": "velity-app/web",
+      "url": "https://github.com/velity-app/web/commit/77672c428f0c207fe0858f8caab6c849f5216170",
+      "date": "2027-01-02T09:37:35Z"
     },
     {
-      "sha": "2e36cc44fac091204916eec10f8a619a2b6012a8",
-      "shortSha": "2e36cc4",
-      "message": "Update package.json",
-      "repository": "inelity/web",
-      "url": "https://github.com/inelity/web/commit/2e36cc44fac091204916eec10f8a619a2b6012a8",
-      "date": "2026-12-31T15:23:55Z"
+      "sha": "96e6a2f4414bbb0383aabca767b656753ab3b0ba",
+      "shortSha": "96e6a2f",
+      "message": "Ship fixed-angle rooms, rolling WebView session",
+      "repository": "velity-app/game-client",
+      "url": "https://github.com/velity-app/game-client/commit/96e6a2f4414bbb0383aabca767b656753ab3b0ba",
+      "date": "2027-01-02T08:40:15Z"
     }
   ]
 }
